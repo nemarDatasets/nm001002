@@ -1,0 +1,14 @@
+{
+  "TaskName": "ieeg",
+  "SamplingFrequency": 1200.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "bipolar",
+  "RecordingDuration": 480.0,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 95,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

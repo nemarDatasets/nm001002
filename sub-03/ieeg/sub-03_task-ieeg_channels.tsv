@@ -1,0 +1,90 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+LTP1-LTP2	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LTP2-LTP3	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LTP3-LTP4	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LTP4-LTP5	SEEG	uV	n/a	n/a	1200	good	n/a
+LTP5-LTP6	SEEG	uV	n/a	n/a	1200	good	n/a
+LTP6-LTP7	SEEG	uV	n/a	n/a	1200	good	n/a
+LTP7-LTP8	SEEG	uV	n/a	n/a	1200	good	n/a
+LTP8-LTP9	SEEG	uV	n/a	n/a	1200	good	n/a
+LTP9-LTP10	SEEG	uV	n/a	n/a	1200	good	n/a
+LAM1-LAM2	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LAM2-LAM3	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LAM3-LAM4	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LAM4-LAM5	SEEG	uV	n/a	n/a	1200	good	n/a
+LAM5-LAM6	SEEG	uV	n/a	n/a	1200	good	n/a
+LAM6-LAM7	SEEG	uV	n/a	n/a	1200	good	n/a
+LAM7-LAM8	SEEG	uV	n/a	n/a	1200	good	n/a
+LAM8-LAM9	SEEG	uV	n/a	n/a	1200	good	n/a
+LAM9-LAM10	SEEG	uV	n/a	n/a	1200	good	n/a
+LAM10-LAM11	SEEG	uV	n/a	n/a	1200	good	n/a
+LAM11-LAM12	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LAM12-LAM13	SEEG	uV	n/a	n/a	1200	good	n/a
+LAM13-LAM14	SEEG	uV	n/a	n/a	1200	good	n/a
+LAH1-LAH2	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LAH2-LAH3	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LAH3-LAH4	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LAH4-LAH5	SEEG	uV	n/a	n/a	1200	good	n/a
+LAH5-LAH6	SEEG	uV	n/a	n/a	1200	good	n/a
+LAH6-LAH7	SEEG	uV	n/a	n/a	1200	good	n/a
+LAH7-LAH8	SEEG	uV	n/a	n/a	1200	good	n/a
+LAH8-LAH9	SEEG	uV	n/a	n/a	1200	good	n/a
+LAH9-LAH10	SEEG	uV	n/a	n/a	1200	good	n/a
+LAH10-LAH11	SEEG	uV	n/a	n/a	1200	good	n/a
+LAH11-LAH12	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LAH12-LAH13	SEEG	uV	n/a	n/a	1200	good	n/a
+LAH13-LAH14	SEEG	uV	n/a	n/a	1200	good	n/a
+LPH1-LPH2	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LPH2-LPH3	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LPH3-LPH4	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LPH4-LPH5	SEEG	uV	n/a	n/a	1200	good	n/a
+LPH5-LPH6	SEEG	uV	n/a	n/a	1200	good	n/a
+LPH6-LPH7	SEEG	uV	n/a	n/a	1200	good	n/a
+LPH7-LPH8	SEEG	uV	n/a	n/a	1200	good	n/a
+LPH8-LPH9	SEEG	uV	n/a	n/a	1200	good	n/a
+LPH9-LPH10	SEEG	uV	n/a	n/a	1200	good	n/a
+LPH10-LPH11	SEEG	uV	n/a	n/a	1200	good	n/a
+LPH11-LPH12	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LST1-LST2	SEEG	uV	n/a	n/a	1200	good	n/a
+LST2-LST3	SEEG	uV	n/a	n/a	1200	good	n/a
+LST3-LST4	SEEG	uV	n/a	n/a	1200	good	n/a
+LST4-LST5	SEEG	uV	n/a	n/a	1200	good	n/a
+LST5-LST6	SEEG	uV	n/a	n/a	1200	good	n/a
+LST6-LST7	SEEG	uV	n/a	n/a	1200	good	n/a
+LST7-LST8	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LBT1-LBT2	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LBT2-LBT3	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LBT3-LBT4	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LBT4-LBT5	SEEG	uV	n/a	n/a	1200	good	n/a
+LBT5-LBT6	SEEG	uV	n/a	n/a	1200	good	n/a
+LBT6-LBT7	SEEG	uV	n/a	n/a	1200	good	n/a
+LBT7-LBT8	SEEG	uV	n/a	n/a	1200	good	n/a
+LBT8-LBT9	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN1-LLIN2	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN2-LLIN3	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN3-LLIN4	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN4-LLIN5	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN5-LLIN6	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN6-LLIN7	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN7-LLIN8	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN8-LLIN9	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN9-LLIN10	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN10-LLIN11	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN11-LLIN12	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN12-LLIN13	SEEG	uV	n/a	n/a	1200	good	n/a
+LLIN13-LLIN14	SEEG	uV	n/a	n/a	1200	good	n/a
+LRS1-LRS2	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LRS2-LRS3	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LRS3-LRS4	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LRS4-LRS5	SEEG	uV	n/a	n/a	1200	good	n/a
+LRS5-LRS6	SEEG	uV	n/a	n/a	1200	good	n/a
+LRS6-LRS7	SEEG	uV	n/a	n/a	1200	good	n/a
+LRS7-LRS8	SEEG	uV	n/a	n/a	1200	good	n/a
+LRS8-LRS9	SEEG	uV	n/a	n/a	1200	good	n/a
+LRS9-LRS10	SEEG	uV	n/a	n/a	1200	good	n/a
+LRS10-LRS11	SEEG	uV	n/a	n/a	1200	good	n/a
+LRS11-LRS12	SEEG	uV	n/a	n/a	1200	bad	flagged rejected in source bipolarInfo
+LRS12-LRS13	SEEG	uV	n/a	n/a	1200	good	n/a
+LRS13-LRS14	SEEG	uV	n/a	n/a	1200	good	n/a
+LRS14-LRS15	SEEG	uV	n/a	n/a	1200	good	n/a
+LRS15-LRS16	SEEG	uV	n/a	n/a	1200	good	n/a
