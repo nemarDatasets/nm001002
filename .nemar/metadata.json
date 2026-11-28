@@ -1,11 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data for artifactClassification",
+  "description": "Stereotactic EEG (sEEG) recordings from three patients at the University of Florida Neuromedicine Hospital, each providing 8 minutes of continuous data during a visual search task. Data were sampled at 1200 Hz from depth electrodes and re-referenced to a bipolar montage by the source authors. The recordings are Dataset 2 of a study on classifying pathology and artifacts in human intracranial cognitive research, and are provided as derived data in BIDS format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Sarah Long": {
       "orcid": "0000-0002-4188-5146"
     }
   },
+  "keywords": [
+    {
+      "term": "stereotactic EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "artifact classification"
+    },
+    {
+      "term": "depth electrodes"
+    },
+    {
+      "term": "visual search"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.20415867",
@@ -28,14 +54,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data for artifactClassification",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "1.16 GB (9 files)"
   ],
@@ -47,25 +70,6 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "A BIDS-formatted intracranial EEG (iEEG) dataset collected at the University of Florida Neuromedicine Hospital, supporting the identification and classification of pathology and artifacts in human intracranial cognitive research. It was reformatted from a figshare deposit for open release under CC-BY-4.0.",
-  "keywords": [
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "artifact classification"
-    },
-    {
-      "term": "pathology"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "5e6633a95b7cb865d265cfc11a48b8a5d8a257b347902ae760297f854c68d41c"
+  "methods_description": "Continuous sEEG was recorded from depth electrodes at 1200 Hz using a g.HIamp amplifier (Guger Technologies) while patients performed a visual search task. The source authors re-referenced the data to a bipolar montage. For BIDS conversion, files were written to BrainVision format without filtering or resampling.",
+  "source_hash": "d1779f66d1ac3985853f8ea45e429b599bcfd996a0e1e3bb9ce8103fc170a29b"
 }
