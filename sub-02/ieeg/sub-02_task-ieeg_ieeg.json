@@ -10,5 +10,8 @@
   "ECOGChannelCount": 0,
   "SEEGChannelCount": 88,
   "DBSChannelCount": 0,
-  "MiscChannelCount": 0
+  "MiscChannelCount": 0,
+  "Manufacturer": "Guger Technologies",
+  "ManufacturersModelName": "g.HIamp",
+  "TaskDescription": "Visual search task, as stated in the paper for dataset 2. The file label `ieeg` is a placeholder from the conversion; the source files do not name the task."
 }

@@ -1,13 +1,32 @@
 # Data for artifactClassification
 
-BIDS-formatted IEEG dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+## What this dataset is
 
-## Source & Attribution
+Dataset 2 (DS2) of Long et al., 'Intracranial Artifact Classification for Cognitive Neuroscience Research Applications' (NeuroImage 2023): 8 minutes of continuous stereotactic EEG from each of three patients at the University of Florida, recorded during a visual search task, sampled at 1200 Hz and re-referenced by the authors to a bipolar montage (channel names are contact pairs). Derived data, because of the bipolar re-referencing.
 
-- **Source URL:** https://figshare.com/articles/dataset/Data_for_artifactClassification/20415867
-- **Source DOI:** 10.6084/m9.figshare.20415867
-- **License:** CC-BY-4.0
+## Source and license
 
-## Ethics Approval
+- Source record: https://figshare.com/articles/dataset/Data_for_artifactClassification/20415867 (doi:10.6084/m9.figshare.20415867)
+- License on the source record: CC BY 4.0
+- Paper: https://doi.org/10.1016/j.neuroimage.2023.119961
+- Code: https://github.com/longse4/artifactClassification
 
-> We collected dataset 2 (DS2) at the University of Florida (UF) Neuromedicine Hospital with approval from the UF’s Institutional Review Board and in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans. (pmc_html:PMC10461234 (doi:10.1016/j.neuroimage.2023.119961))
+## Conversion for NEMAR
+
+The three participant recordings were written to BrainVision without filtering or resampling.
+
+## Known limitations
+
+- A fourth recording in the first conversion (`sub-04`) was the acquisition software's `TestSubject.dat` example file, not a participant, and has been removed.
+- Dataset 1 of the paper (3-second labelled segments from Brno and Mayo Clinic) is not part of this dataset.
+- Electrode coordinates are not provided by the source (`n/a`). No participant demographics are provided.
+
+## Ethics
+
+> We collected dataset 2 (DS2) at the University of Florida (UF) Neuromedicine Hospital with approval from the UF’s Institutional Review Board and in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans.
+
+Source of this statement: Long et al. 2023, doi:10.1016/j.neuroimage.2023.119961 (PMC10461234), checked verbatim on 2026-11-28.
+
+## How to cite
+
+Cite the figshare record (doi:10.6084/m9.figshare.20415867) and Long et al., NeuroImage 2023, doi:10.1016/j.neuroimage.2023.119961.
