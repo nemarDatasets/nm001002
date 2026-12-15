@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for artifactClassification",
-  "description": "Stereotactic EEG recordings from three patients at the University of Florida Neuromedicine Hospital, each providing 8 minutes of continuous data during a visual search task. Data were sampled at 1200 Hz and re-referenced to a bipolar montage by the source authors. They correspond to Dataset 2 of a study on classifying pathology and artifacts in human intracranial recordings. This is a BIDS conversion of the original figshare release.",
-  "methods_description": "Continuous stereotactic EEG was recorded from depth electrodes at 1200 Hz (g.HIamp, Guger Technologies) during a visual search task. The source authors re-referenced the data to a bipolar montage, so channel names are contact pairs. The conversion to BrainVision format applied no filtering or resampling.",
+  "description": "Dataset 2 from Long et al. (NeuroImage 2023) on intracranial artifact classification. It contains 8 minutes of continuous stereotactic EEG from each of three patients at the University of Florida, recorded at 1200 Hz during a visual search task. The data are re-referenced to a bipolar montage and converted to BIDS with BrainVision files.",
+  "methods_description": "Stereotactic EEG was recorded from depth electrodes at 1200 Hz (g.HIamp, Guger Technologies) during a visual search task. The source authors re-referenced the signals to a bipolar montage. The BIDS conversion wrote BrainVision files without filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -71,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5e6ad826efb41fd13e00a66289ca793adb5d3a67351e479578722b708312d7d5"
+  "source_hash": "ab1db5fec11d35d9147d3b97bc826dd5fd696e9555ef8612650cf6bef9ce247a"
 }
