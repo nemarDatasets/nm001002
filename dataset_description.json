@@ -3,12 +3,12 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "Authors": [
     "Sarah Long"
   ],
   "EthicsApprovals": [
-    "We collected dataset 2 (DS2) at the University of Florida (UF) Neuromedicine Hospital with approval from the UF’s Institutional Review Board and in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans."
+    "We collected dataset 2 (DS2) at the University of Florida (UF) Neuromedicine Hospital with approval from the UF\u2019s Institutional Review Board and in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans."
   ],
   "ReferencesAndLinks": [
     "https://figshare.com/articles/dataset/Data_for_artifactClassification/20415867",

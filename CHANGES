@@ -1,3 +1,6 @@
+1.0.3 2026-12-15
+  - Update metadata date.
+
 1.0.2 2026-12-02
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - fixed Conversion section pointer direction in README (below -> above).
