@@ -1,3 +1,6 @@
+1.0.5	2026-12-20
+  - Normalized CHANGES 1.0.0 entries to remove embedded dates and bumped Version to 1.0.5.
+
 1.0.4	2026-12-20
   - Replaced Name with descriptive title "Intracranial EEG Data for Artifact Classification" while retaining original Figshare title "Data for artifactClassification" in citations.
   - Pinned SourceDatasets DOI to 10.6084/m9.figshare.20415867.v1 (Version "1"), renamed README to README.md with File layout section, added official CC-BY-4.0 LICENSE file, and bumped Version to 1.0.4.
@@ -19,5 +22,4 @@
 
 1.0.0	2026-11-26
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
-  - 2026-11-28: Removed sub-04: it was the acquisition GUI's TestSubject.dat example, not a participant.
-  - 2026-11-28: DatasetType set to derivative (bipolar re-referenced by the source authors); amplifier from the paper; README rewritten from the source.
+  - Removed sub-04 (acquisition GUI TestSubject.dat example file, not a participant), set DatasetType to derivative for bipolar re-referencing by the source authors, documented amplifier details, and updated README from the source.
