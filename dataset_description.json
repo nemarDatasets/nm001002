@@ -1,14 +1,14 @@
 {
-  "Name": "Data for artifactClassification",
+  "Name": "Intracranial EEG Data for Artifact Classification",
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "Authors": [
     "Sarah Long"
   ],
   "EthicsApprovals": [
-    "We collected dataset 2 (DS2) at the University of Florida (UF) Neuromedicine Hospital with approval from the UF\u2019s Institutional Review Board and in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans."
+    "We collected dataset 2 (DS2) at the University of Florida (UF) Neuromedicine Hospital with approval from the UF’s Institutional Review Board and in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans."
   ],
   "ReferencesAndLinks": [
     "https://figshare.com/articles/dataset/Data_for_artifactClassification/20415867",
@@ -16,11 +16,12 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://figshare.com/articles/dataset/Data_for_artifactClassification/20415867",
-      "DOI": "10.6084/m9.figshare.20415867"
+      "URL": "https://figshare.com/articles/dataset/Data_for_artifactClassification/20415867/1",
+      "DOI": "10.6084/m9.figshare.20415867.v1",
+      "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "HowToAcknowledge": "Please cite Sarah Long, \"Data for artifactClassification\" (Figshare, https://doi.org/10.6084/m9.figshare.20415867.v1) and Long et al., NeuroImage 2023 (https://doi.org/10.1016/j.neuroimage.2023.119961).",
   "GeneratedBy": [
     {
       "Name": "Source authors' processing (Long et al., NeuroImage 2023, dataset 2)",

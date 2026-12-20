@@ -1,4 +1,4 @@
-# Data for artifactClassification
+# Intracranial EEG Data for Artifact Classification
 
 ## What this dataset is
 
@@ -7,11 +7,11 @@ Dataset 2 (DS2) of Long et al., 'Intracranial Artifact Classification for Cognit
 
 ## Citation and contact
 
-Sarah Long. "Data for artifactClassification". https://figshare.com/articles/dataset/Data_for_artifactClassification/20415867. This deposit is a signal-identical BIDS conversion of that release.
+Sarah Long. "Data for artifactClassification". https://figshare.com/articles/dataset/Data_for_artifactClassification/20415867/1 (doi:10.6084/m9.figshare.20415867.v1). This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source and license
 
-- Source record: https://figshare.com/articles/dataset/Data_for_artifactClassification/20415867 (doi:10.6084/m9.figshare.20415867)
+- Source record: https://figshare.com/articles/dataset/Data_for_artifactClassification/20415867 (doi:10.6084/m9.figshare.20415867.v1)
 - License on the source record: CC BY 4.0
 - Paper: https://doi.org/10.1016/j.neuroimage.2023.119961
 - Code: https://github.com/longse4/artifactClassification
@@ -34,7 +34,7 @@ Source of this statement: Long et al. 2023, doi:10.1016/j.neuroimage.2023.119961
 
 ## How to cite
 
-Cite the figshare record (doi:10.6084/m9.figshare.20415867) and Long et al., NeuroImage 2023, doi:10.1016/j.neuroimage.2023.119961.
+Cite the figshare record (doi:10.6084/m9.figshare.20415867.v1) and Long et al., NeuroImage 2023, doi:10.1016/j.neuroimage.2023.119961.
 
 ## Licence and ethics status (2026-12-02)
 
@@ -44,3 +44,12 @@ Cite the figshare record (doi:10.6084/m9.figshare.20415867) and Long et al., Neu
 ## At a glance
 
 - 3 participant(s); task(s): ieeg (conversion is signal-identical; details in Conversion above).
+
+## File layout
+
+- `dataset_description.json`: BIDS dataset metadata, source citation, license, and ethics approval.
+- `README.md`: dataset overview, conversion notes, known limitations, ethics, and file layout.
+- `CHANGES`: release version history.
+- `LICENSE`: CC-BY-4.0 license text.
+- `participants.tsv`: participant list (3 participants: `sub-01`, `sub-02`, `sub-03`).
+- `sub-01/ieeg/` .. `sub-03/ieeg/`: 3 continuous bipolar stereo-EEG BrainVision recordings (1200 Hz; 88, 89, and 95 SEEG channels) with `*_ieeg.json`, `*_channels.tsv`, `*_events.tsv`, `*_electrodes.tsv`, and `*_coordsystem.json`.
