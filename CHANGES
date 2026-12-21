@@ -1,3 +1,6 @@
+1.0.7	2026-12-21
+  - Replaced internal framework identifier in GeneratedBy[1].Name with 'BrainVision BIDS converter', fixed minor punctuation/heading wording in README.md, and bumped Version to 1.0.7.
+
 1.0.6	2026-12-20
   - Aligned dataset Name, README.md H1, and .nemar/metadata.json title verbatim to upstream Figshare title 'Data for artifactClassification' and bumped Version to 1.0.6.
 

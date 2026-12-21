@@ -39,11 +39,11 @@ Cite the figshare record (doi:10.6084/m9.figshare.20415867.v1) and Long et al., 
 ## Licence and ethics status (2026-12-02)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: We collected dataset 2 (DS2) at the University of Florida (UF) Neuromedicine Hospital with approval from the UF’s Institutional Review Board and in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans..
+- Ethics approvals recorded in dataset_description.json: We collected dataset 2 (DS2) at the University of Florida (UF) Neuromedicine Hospital with approval from the UF’s Institutional Review Board and in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans.
 
 ## At a glance
 
-- 3 participant(s); task(s): ieeg (conversion is signal-identical; details in Conversion above).
+- 3 participant(s); task(s): ieeg (conversion is signal-identical; details in Conversion for NEMAR above).
 
 ## File layout
 

@@ -3,7 +3,7 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "Authors": [
     "Sarah Long"
   ],
@@ -28,7 +28,7 @@
       "Description": "Recorded from depth electrodes at 1200 Hz (g.HIamp, Guger Technologies) and re-referenced using a bipolar montage by the source authors."
     },
     {
-      "Name": "nemar-digestion-framework",
+      "Name": "BrainVision BIDS converter",
       "Description": "Conversion of the source files to BrainVision (IEEE float32) with BIDS sidecars; no filtering, re-referencing or resampling was applied in this step."
     }
   ]
