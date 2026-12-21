@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for artifactClassification",
-  "description": "This dataset contains 8 minutes of continuous stereotactic EEG (SEEG) from each of three patients, recorded at the University of Florida Neuromedicine Hospital during a visual search task. Signals were sampled at 1200 Hz from depth electrodes and bipolar re-referenced by the source authors. It is Dataset 2 from a study on identifying and classifying pathology and artifacts in intracranial recordings for cognitive neuroscience research. It is a BIDS conversion of the original figshare release.",
-  "methods_description": "Recordings were acquired from depth electrodes at 1200 Hz using a g.HIamp amplifier (Guger Technologies) during a visual search task, and re-referenced to a bipolar montage by the source authors. The files were converted to BrainVision format with BIDS sidecars, without additional filtering, re-referencing or resampling.",
+  "description": "Eight minutes of continuous stereotactic EEG (SEEG) from each of three patients at the University of Florida, recorded during a visual search task at 1200 Hz and re-referenced to a bipolar montage. This is dataset 2 of a study on identifying and classifying pathology and artifacts in human intracranial recordings for cognitive neuroscience research. This release is a signal-identical BIDS conversion of the figshare deposit.",
+  "methods_description": "Depth electrode recordings were acquired with a g.HIamp amplifier (Guger Technologies) at 1200 Hz during a visual search task, then re-referenced by the source authors to a bipolar montage. The data were converted to BrainVision format with BIDS sidecars, without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -77,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f74c0d13c59b098c669da48e1215b22c9b598754fb91de6f887b0abc6b20f1e8"
+  "source_hash": "2da709c9d26aa53b9005fecd8ab8810908ad46017c6d7e45c0ba7fa5153d9259"
 }
