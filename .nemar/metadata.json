@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for artifactClassification",
-  "description": "This dataset contains eight minutes of continuous stereotactic EEG (sEEG) from each of three patients, recorded at the University of Florida Neuromedicine Hospital during a visual search task. Signals were sampled at 1200 Hz and re-referenced to a bipolar montage by the original authors. It is Dataset 2 of a study on identifying and classifying pathology and artifacts in human intracranial recordings, and is provided here as a BIDS conversion of the figshare release.",
-  "methods_description": "Depth electrode recordings were acquired at 1200 Hz with a g.HIamp amplifier (Guger Technologies) during a visual search task. The source authors re-referenced the data to a bipolar montage. The recordings were converted to BrainVision format with BIDS sidecars, without filtering or resampling.",
+  "description": "This dataset contains 8 minutes of continuous stereotactic EEG (SEEG) from each of three patients, recorded at the University of Florida Neuromedicine Hospital during a visual search task. Signals were sampled at 1200 Hz and re-referenced by the original authors to a bipolar montage. It is dataset 2 of a study on identifying and classifying pathology and artifacts in intracranial recordings for cognitive neuroscience research, and is provided here as a BIDS conversion of the figshare release.",
+  "methods_description": "Depth electrode recordings were acquired at 1200 Hz with a g.HIamp amplifier (Guger Technologies) during a visual search task and re-referenced to a bipolar montage by the source authors. The recordings were converted to BrainVision format with BIDS sidecars, without filtering, re-referencing or resampling in the conversion step.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,24 +13,22 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "stereotactic EEG"
     },
     {
-      "term": "stereotactic EEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "artifact classification"
     },
     {
-      "term": "visual search"
-    },
-    {
       "term": "bipolar montage"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "visual search"
+    },
+    {
+      "term": "epilepsy"
     }
   ],
   "related_identifiers": [
@@ -77,5 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c50aa3f940c7358d0474fb359a03a5cd54f12bacc0bac549eadea5a319d2595f"
+  "source_hash": "142f45f224b5d25d0aa2440111f80045677a40f566950d956de30d7ba498ed13"
 }
