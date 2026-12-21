@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for artifactClassification",
-  "description": "Eight minutes of continuous stereotactic EEG (SEEG) from each of three patients at the University of Florida, recorded during a visual search task at 1200 Hz and re-referenced to a bipolar montage. This is dataset 2 of a study on identifying and classifying pathology and artifacts in human intracranial recordings for cognitive neuroscience research. This release is a signal-identical BIDS conversion of the figshare deposit.",
-  "methods_description": "Depth electrode recordings were acquired with a g.HIamp amplifier (Guger Technologies) at 1200 Hz during a visual search task, then re-referenced by the source authors to a bipolar montage. The data were converted to BrainVision format with BIDS sidecars, without filtering or resampling.",
+  "description": "This dataset contains eight minutes of continuous stereotactic EEG (sEEG) from each of three patients, recorded at the University of Florida Neuromedicine Hospital during a visual search task. Signals were sampled at 1200 Hz and re-referenced to a bipolar montage by the original authors. It is Dataset 2 of a study on identifying and classifying pathology and artifacts in human intracranial recordings, and is provided here as a BIDS conversion of the figshare release.",
+  "methods_description": "Depth electrode recordings were acquired at 1200 Hz with a g.HIamp amplifier (Guger Technologies) during a visual search task. The source authors re-referenced the data to a bipolar montage. The recordings were converted to BrainVision format with BIDS sidecars, without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,10 +22,10 @@
       "term": "artifact classification"
     },
     {
-      "term": "bipolar montage"
+      "term": "visual search"
     },
     {
-      "term": "visual search"
+      "term": "bipolar montage"
     },
     {
       "term": "Electroencephalography",
@@ -77,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2da709c9d26aa53b9005fecd8ab8810908ad46017c6d7e45c0ba7fa5153d9259"
+  "source_hash": "c50aa3f940c7358d0474fb359a03a5cd54f12bacc0bac549eadea5a319d2595f"
 }
