@@ -1,3 +1,6 @@
+1.0.8	2026-12-21
+  - Removed internal framework name from CHANGES 1.0.0 entry and bumped Version to 1.0.8.
+
 1.0.7	2026-12-21
   - Replaced internal framework identifier in GeneratedBy[1].Name with 'BrainVision BIDS converter', fixed minor punctuation/heading wording in README.md, and bumped Version to 1.0.7.
 
@@ -27,5 +30,5 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0	2026-11-26
-  - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+  - Prepared clean BIDS release (CC-BY-4.0, verified ethics, privacy-sanitized).
   - Removed sub-04 (acquisition GUI TestSubject.dat example file, not a participant), set DatasetType to derivative for bipolar re-referencing by the source authors, documented amplifier details, and updated README from the source.
