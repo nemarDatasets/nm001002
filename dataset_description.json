@@ -1,9 +1,9 @@
 {
-  "Name": "Intracranial EEG Data for Artifact Classification",
+  "Name": "Data for artifactClassification",
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "Authors": [
     "Sarah Long"
   ],

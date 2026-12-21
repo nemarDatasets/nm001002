@@ -1,4 +1,4 @@
-# Intracranial EEG Data for Artifact Classification
+# Data for artifactClassification
 
 ## What this dataset is
 

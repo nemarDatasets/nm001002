@@ -1,3 +1,6 @@
+1.0.6	2026-12-20
+  - Aligned dataset Name, README.md H1, and .nemar/metadata.json title verbatim to upstream Figshare title 'Data for artifactClassification' and bumped Version to 1.0.6.
+
 1.0.5	2026-12-20
   - Normalized CHANGES 1.0.0 entries to remove embedded dates and bumped Version to 1.0.5.
 
