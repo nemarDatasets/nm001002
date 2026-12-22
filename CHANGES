@@ -1,3 +1,6 @@
+1.0.10	2026-12-22
+  - Removed literal directory-name reference from README.md Known limitations note and bumped Version to 1.0.10.
+
 1.0.9	2026-12-22
   - Updated Name and README.md H1 to "Intracranial EEG Data for Artifact Classification" while retaining the original Figshare title "Data for artifactClassification" in citations.
   - Documented exact per-subject SEEG channel counts (95, 88, 89), good/bad counts, total duration (1440.0 s / 0.4000 h), events.tsv row counts (361, 657, 1384; 2402 total), and exact BIDS file patterns in README.md, and bumped Version to 1.0.9.

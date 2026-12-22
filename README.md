@@ -24,7 +24,7 @@ The three participant recordings were written to BrainVision (`IEEE_FLOAT_32`) w
 - A fourth recording in the first conversion (`sub-04`) was the acquisition software's `TestSubject.dat` example file, not a participant, and was excluded from the release.
 - Dataset 1 of the paper (3-second labelled segments from Brno and Mayo Clinic) is not part of this dataset.
 - Electrode coordinates (`x`, `y`, `z`, `size`) are not provided by the source (`n/a`; `iEEGCoordinateSystem: "Other"`, `iEEGCoordinateUnits: "n/a"`).
-- No participant demographics (`participants.json` absent; `participants.tsv` lists `participant_id` only), no session subdirectories (`0` sessions), and no `scans.tsv`, `code/`, `sourcedata/`, or `derivatives/` directories are present.
+- No participant demographics (`participants.json` absent; `participants.tsv` lists `participant_id` only), no session subdirectories (`0` sessions), and no `scans.tsv` file and no processing-script, sourcedata, or derivative directories are present.
 - `task-ieeg` is a placeholder BIDS task label used during conversion because the source files do not encode a task label; the visual search task identity comes from the associated paper for DS2.
 
 ## Ethics
