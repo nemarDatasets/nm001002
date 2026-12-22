@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial EEG Data for Artifact Classification",
-  "description": "Stereotactic EEG (SEEG) recordings from three patients at the University of Florida Neuromedicine Hospital, collected during a visual search task. Each patient contributes 8 minutes of continuous bipolar-referenced data sampled at 1200 Hz, with event annotations labelling artifacts, physiological activity, and pathological interictal epileptiform discharges. The data support development and evaluation of artifact and pathology classification methods for human intracranial cognitive research.",
-  "methods_description": "Depth electrode (SEEG) recordings were acquired at 1200 Hz with a g.HIamp amplifier (Guger Technologies) during a visual search task and re-referenced by the source authors to a bipolar montage. The files were converted to BrainVision format with BIDS sidecars, without additional filtering, re-referencing or resampling.",
+  "description": "This dataset provides 8 minutes of continuous stereotactic EEG (SEEG) from each of three patients, recorded at the University of Florida Neuromedicine Hospital during a visual search task. Recordings were sampled at 1200 Hz from depth electrodes and re-referenced to a bipolar montage. Event annotations label artifact, pathology (interictal epileptiform discharge) and physiological activity. It is a BIDS conversion of dataset 2 from Long et al. (NeuroImage 2023) on intracranial artifact classification.",
+  "methods_description": "Stereotactic EEG was recorded from depth electrodes at 1200 Hz using a g.HIamp amplifier (Guger Technologies) in three patients performing a visual search task. The source authors re-referenced the data to a bipolar montage. The files were converted to BrainVision format (IEEE float32) with BIDS sidecars, without additional filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -77,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f6042b2cdefbfcce51d13efb09a0cbefe2ff31cd90d38c44cebbf18efba620ad"
+  "source_hash": "8cbf18f78148c81f7fbdfe8a44456921fb997eff0e7facd4e2b67ee01f5b1641"
 }
