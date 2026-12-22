@@ -1,9 +1,8 @@
-# Data for artifactClassification
+# Intracranial EEG Data for Artifact Classification
 
 ## What this dataset is
 
-Dataset 2 (DS2) of Long et al., 'Intracranial Artifact Classification for Cognitive Neuroscience Research Applications' (NeuroImage 2023): 8 minutes of continuous stereotactic EEG from each of three patients at the University of Florida, recorded during a visual search task, sampled at 1200 Hz and re-referenced by the authors to a bipolar montage (channel names are contact pairs). Derived data, because of the bipolar re-referencing.
-
+Dataset 2 (DS2) of Long et al., 'Intracranial Artifact Classification for Cognitive Neuroscience Research Applications' (NeuroImage 2023), originally released on Figshare under the title *Data for artifactClassification*: 8 minutes (480.0 s) of continuous stereotactic EEG (SEEG) from each of three patients (`sub-01`, `sub-02`, `sub-03`) at the University of Florida Neuromedicine Hospital, recorded during a visual search task, sampled at 1200.0 Hz (`g.HIamp`, Guger Technologies) and re-referenced by the source authors to a bipolar montage (channel names are contact pairs). `DatasetType` is `derivative` because of the bipolar re-referencing.
 
 ## Citation and contact
 
@@ -12,19 +11,21 @@ Sarah Long. "Data for artifactClassification". https://figshare.com/articles/dat
 ## Source and license
 
 - Source record: https://figshare.com/articles/dataset/Data_for_artifactClassification/20415867 (doi:10.6084/m9.figshare.20415867.v1)
-- License on the source record: CC BY 4.0
+- License on the source record: CC BY 4.0 (`CC-BY-4.0`)
 - Paper: https://doi.org/10.1016/j.neuroimage.2023.119961
 - Code: https://github.com/longse4/artifactClassification
 
 ## Conversion for NEMAR
 
-The three participant recordings were written to BrainVision without filtering or resampling.
+The three participant recordings were written to BrainVision (`IEEE_FLOAT_32`) without filtering, re-referencing, or resampling beyond the source authors' bipolar montage.
 
 ## Known limitations
 
-- A fourth recording in the first conversion (`sub-04`) was the acquisition software's `TestSubject.dat` example file, not a participant, and has been removed.
+- A fourth recording in the first conversion (`sub-04`) was the acquisition software's `TestSubject.dat` example file, not a participant, and was excluded from the release.
 - Dataset 1 of the paper (3-second labelled segments from Brno and Mayo Clinic) is not part of this dataset.
-- Electrode coordinates are not provided by the source (`n/a`). No participant demographics are provided.
+- Electrode coordinates (`x`, `y`, `z`, `size`) are not provided by the source (`n/a`; `iEEGCoordinateSystem: "Other"`, `iEEGCoordinateUnits: "n/a"`).
+- No participant demographics (`participants.json` absent; `participants.tsv` lists `participant_id` only), no session subdirectories (`0` sessions), and no `scans.tsv`, `code/`, `sourcedata/`, or `derivatives/` directories are present.
+- `task-ieeg` is a placeholder BIDS task label used during conversion because the source files do not encode a task label; the visual search task identity comes from the associated paper for DS2.
 
 ## Ethics
 
@@ -34,16 +35,22 @@ Source of this statement: Long et al. 2023, doi:10.1016/j.neuroimage.2023.119961
 
 ## How to cite
 
-Cite the figshare record (doi:10.6084/m9.figshare.20415867.v1) and Long et al., NeuroImage 2023, doi:10.1016/j.neuroimage.2023.119961.
+Cite the figshare record ("Data for artifactClassification", doi:10.6084/m9.figshare.20415867.v1) and Long et al., NeuroImage 2023, doi:10.1016/j.neuroimage.2023.119961.
 
-## Licence and ethics status (2026-12-02)
+## Licence and ethics status
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: We collected dataset 2 (DS2) at the University of Florida (UF) Neuromedicine Hospital with approval from the UF’s Institutional Review Board and in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans.
+- Ethics approvals recorded in `dataset_description.json`: We collected dataset 2 (DS2) at the University of Florida (UF) Neuromedicine Hospital with approval from the UF’s Institutional Review Board and in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans.
 
 ## At a glance
 
-- 3 participant(s); task(s): ieeg (conversion is signal-identical; details in Conversion for NEMAR above).
+- **Subjects / sessions / recordings:** 3 participants (`sub-01`, `sub-02`, `sub-03`), 0 sessions, 3 continuous BrainVision `ieeg` recordings (`task-ieeg`).
+- **Sampling rate and duration:** 1200.0 Hz across all 3 recordings; 480.0 s per recording, total recording duration 1440.0 s (0.4000 hours).
+- **Per-recording channels and events:**
+  - `sub-01`: 95 SEEG channels (89 `good`, 6 `bad`); 361 event rows (`trial_type`: `artifact`, `class_0`, `pathology_ied`, `physiology`; `annotator`: `auto_detector`).
+  - `sub-02`: 88 SEEG channels (81 `good`, 7 `bad`); 657 event rows (`trial_type`: `pathology_ied`, `physiology`; `annotator`: `auto_detector`, `bruzzone`).
+  - `sub-03`: 89 SEEG channels (66 `good`, 23 `bad`); 1384 event rows (`trial_type`: `artifact`, `pathology_ied`, `physiology`; `annotator`: `auto_detector`, `bruzzone`).
+  - **Total events:** 2402 rows across 3 `*_events.tsv` files (`onset`, `duration`, `trial_type`, `channel`, `annotator`).
 
 ## File layout
 
@@ -52,4 +59,4 @@ Cite the figshare record (doi:10.6084/m9.figshare.20415867.v1) and Long et al., 
 - `CHANGES`: release version history.
 - `LICENSE`: CC-BY-4.0 license text.
 - `participants.tsv`: participant list (3 participants: `sub-01`, `sub-02`, `sub-03`).
-- `sub-01/ieeg/` .. `sub-03/ieeg/`: 3 continuous bipolar stereo-EEG BrainVision recordings (1200 Hz; 88, 89, and 95 SEEG channels) with `*_ieeg.json`, `*_channels.tsv`, `*_events.tsv`, `*_electrodes.tsv`, and `*_coordsystem.json`.
+- `sub-01/ieeg/` .. `sub-03/ieeg/`: 3 continuous bipolar SEEG BrainVision recordings with `sub-XX_task-ieeg_ieeg.{vhdr,vmrk,eeg}`, `sub-XX_task-ieeg_ieeg.json`, `sub-XX_task-ieeg_channels.tsv`, `sub-XX_task-ieeg_events.tsv`, `sub-XX_electrodes.tsv`, and `sub-XX_coordsystem.json`.
