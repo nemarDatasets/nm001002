@@ -1,362 +1,832 @@
-onset	duration	trial_type	channel	annotator
-0.000833	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.000833	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.000833	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.000833	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.000833	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.001667	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.003333	0.0	physiology	RAH8-RAH9	auto_detector
-0.005833	0.0	pathology_ied	RLIN1-RLIN2	auto_detector
-0.014167	0.0	physiology	RLIN9-RLIN10	auto_detector
-0.014167	0.0	physiology	RLIN10-RLIN11	auto_detector
-0.014167	0.0	physiology	RLIN12-RLIN13	auto_detector
-0.015000	0.0	physiology	LAH7-LAH8	auto_detector
-0.015000	0.0	physiology	LAH8-LAH9	auto_detector
-0.015000	0.0	pathology_ied	LPH11-LPH12	auto_detector
-0.016667	0.0	pathology_ied	RAM1-RAM2	auto_detector
-0.016667	0.0	pathology_ied	RAM2-RAM3	auto_detector
-0.016667	0.0	pathology_ied	RAM3-RAM4	auto_detector
-0.016667	0.0	pathology_ied	RAM5-RAM6	auto_detector
-0.016667	0.0	pathology_ied	RAM6-RAM7	auto_detector
-0.016667	0.0	pathology_ied	RAM7-RAM8	auto_detector
-0.016667	0.0	pathology_ied	RAM8-RAM9	auto_detector
-0.016667	0.0	pathology_ied	RAM9-RAM10	auto_detector
-0.016667	0.0	pathology_ied	RAM11-RAM12	auto_detector
-0.016667	0.0	pathology_ied	RAH3-RAH4	auto_detector
-0.016667	0.0	pathology_ied	RAH4-RAH5	auto_detector
-0.016667	0.0	physiology	RAH7-RAH8	auto_detector
-0.016667	0.0	pathology_ied	RAH8-RAH9	auto_detector
-0.016667	0.0	pathology_ied	RPH2-RPH3	auto_detector
-0.016667	0.0	pathology_ied	ROF7-ROF8	auto_detector
-0.020000	0.0	physiology	LAH10-LAH11	auto_detector
-0.025000	0.0	pathology_ied	RAM1-RAM2	auto_detector
-0.031667	0.0	pathology_ied	RAM10-RAM11	auto_detector
-0.038333	0.0	pathology_ied	RAM9-RAM10	auto_detector
-0.038333	0.0	pathology_ied	RAH8-RAH9	auto_detector
-0.039167	0.0	physiology	RAM6-RAM7	auto_detector
-0.039167	0.0	physiology	RAH7-RAH8	auto_detector
-0.039167	0.0	pathology_ied	RPH4-RPH5	auto_detector
-0.039167	0.0	pathology_ied	RPH7-RPH8	auto_detector
-0.039167	0.0	physiology	RPH10-RPH11	auto_detector
-0.040000	0.0	pathology_ied	RPH7-RPH8	auto_detector
-0.040000	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.040000	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.040000	0.0	physiology	RPH10-RPH11	auto_detector
-0.044167	0.0	physiology	RRS7-RRS8	auto_detector
-0.047500	0.0	pathology_ied	RLIN8-RLIN9	auto_detector
-0.047500	0.0	pathology_ied	RLIN9-RLIN10	auto_detector
-0.047500	0.0	pathology_ied	RLIN10-RLIN11	auto_detector
-0.050833	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.051667	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.051667	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.051667	0.0	physiology	RPH10-RPH11	auto_detector
-0.054167	0.0	pathology_ied	RLIN4-RLIN5	auto_detector
-0.056667	0.0	physiology	RAM11-RAM12	auto_detector
-0.057500	0.0	physiology	RLIN9-RLIN10	auto_detector
-0.059167	0.0	physiology	RRS15-RRS16	auto_detector
-0.060833	0.0	physiology	LAH7-LAH8	auto_detector
-0.060833	0.0	physiology	LAH8-LAH9	auto_detector
-0.060833	0.0	physiology	LAH11-LAH12	auto_detector
-0.061667	0.0	pathology_ied	RLIN4-RLIN5	auto_detector
-0.063333	0.0	physiology	RLIN8-RLIN9	auto_detector
-0.064167	0.0	physiology	RAH7-RAH8	auto_detector
-0.065000	0.0	physiology	RLIN10-RLIN11	auto_detector
-0.066667	0.0	physiology	RPH6-RPH7	auto_detector
-0.069167	0.0	physiology	LAH7-LAH8	auto_detector
-0.071667	0.0	pathology_ied	RAM8-RAM9	auto_detector
-0.071667	0.0	pathology_ied	RAM10-RAM11	auto_detector
-0.071667	0.0	pathology_ied	RAM11-RAM12	auto_detector
-0.071667	0.0	physiology	RAH7-RAH8	auto_detector
-0.071667	0.0	pathology_ied	RRS13-RRS14	auto_detector
-0.072500	0.0	physiology	LAH7-LAH8	auto_detector
-0.072500	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.072500	0.0	pathology_ied	RRS13-RRS14	auto_detector
-0.072500	0.0	pathology_ied	RRS14-RRS15	auto_detector
-0.072500	0.0	pathology_ied	RRS14-RRS15	auto_detector
-0.072500	0.0	pathology_ied	RRS15-RRS16	auto_detector
-0.075000	0.0	physiology	LPH9-LPH10	auto_detector
-0.075000	0.0	physiology	LPH11-LPH12	auto_detector
-0.080833	0.0	physiology	RAH7-RAH8	auto_detector
-0.080833	0.0	pathology_ied	RAH8-RAH9	auto_detector
-0.081667	0.0	physiology	LAH8-LAH9	auto_detector
-0.086667	0.0	pathology_ied	RLIN2-RLIN3	auto_detector
-0.087500	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.089167	0.0	pathology_ied	RAM11-RAM12	auto_detector
-0.089167	0.0	physiology	RAH7-RAH8	auto_detector
-0.090000	0.0	physiology	RAH8-RAH9	auto_detector
-0.096667	0.0	physiology	LAH11-LAH12	auto_detector
-0.097500	0.0	physiology	RAH8-RAH9	auto_detector
-0.100833	0.0	pathology_ied	RLIN4-RLIN5	auto_detector
-0.101667	0.0	physiology	LAH7-LAH8	auto_detector
-0.101667	0.0	physiology	LAH9-LAH10	auto_detector
-0.101667	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.101667	0.0	pathology_ied	RLIN2-RLIN3	auto_detector
-0.102500	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.102500	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.102500	0.0	physiology	RPH10-RPH11	auto_detector
-0.104167	0.0	physiology	LAH7-LAH8	auto_detector
-0.106667	0.0	pathology_ied	RLIN4-RLIN5	auto_detector
-0.108333	0.0	pathology_ied	RAM7-RAM8	auto_detector
-0.108333	0.0	pathology_ied	RAM8-RAM9	auto_detector
-0.108333	0.0	pathology_ied	RAM10-RAM11	auto_detector
-0.108333	0.0	pathology_ied	RAM11-RAM12	auto_detector
-0.108333	0.0	physiology	RAH8-RAH9	auto_detector
-0.109167	0.0	pathology_ied	RLIN1-RLIN2	auto_detector
-0.110000	0.0	pathology_ied	RLIN2-RLIN3	auto_detector
-0.110833	0.0	pathology_ied	RLIN2-RLIN3	auto_detector
-0.110833	0.0	physiology	RLIN9-RLIN10	auto_detector
-0.112500	0.0	physiology	LAH8-LAH9	auto_detector
-0.112500	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.115833	0.0	pathology_ied	RAH1-RAH2	auto_detector
-0.115833	0.0	pathology_ied	RAH2-RAH3	auto_detector
-0.115833	0.0	pathology_ied	RAH3-RAH4	auto_detector
-0.115833	0.0	pathology_ied	RLIN4-RLIN5	auto_detector
-0.115833	0.0	pathology_ied	ROF6-ROF7	auto_detector
-0.120833	0.0	pathology_ied	RAM9-RAM10	auto_detector
-0.120833	0.0	pathology_ied	RAM10-RAM11	auto_detector
-0.120833	0.0	pathology_ied	RAM11-RAM12	auto_detector
-0.120833	0.0	physiology	RAH8-RAH9	auto_detector
-0.121667	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.123333	0.0	pathology_ied	RAM11-RAM12	auto_detector
-0.125000	0.0	physiology	RLIN9-RLIN10	auto_detector
-0.127500	0.0	physiology	LAH7-LAH8	auto_detector
-0.128333	0.0	physiology	RRS4-RRS5	auto_detector
-0.130000	0.0	physiology	RAM6-RAM7	auto_detector
-0.130000	0.0	physiology	RAH8-RAH9	auto_detector
-0.133333	0.0	pathology_ied	RRS13-RRS14	auto_detector
-0.133333	0.0	pathology_ied	RRS14-RRS15	auto_detector
-0.135000	0.0	pathology_ied	RAM1-RAM2	auto_detector
-0.135000	0.0	pathology_ied	RAH1-RAH2	auto_detector
-0.135000	0.0	pathology_ied	ROF7-ROF8	auto_detector
-0.140833	0.0	physiology	LAH8-LAH9	auto_detector
-0.141667	0.0	artifact	RAM11-RAM12	auto_detector
-0.145833	0.0	physiology	RLIN10-RLIN11	auto_detector
-0.146667	0.0	physiology	RLIN10-RLIN11	auto_detector
-0.148333	0.0	artifact	RAM11-RAM12	auto_detector
-0.153333	0.0	physiology	RLIN9-RLIN10	auto_detector
-0.155833	0.0	pathology_ied	RRS1-RRS2	auto_detector
-0.155833	0.0	pathology_ied	RRS4-RRS5	auto_detector
-0.156667	0.0	pathology_ied	RLIN4-RLIN5	auto_detector
-0.160000	0.0	physiology	RLIN9-RLIN10	auto_detector
-0.164167	0.0	pathology_ied	RAM10-RAM11	auto_detector
-0.164167	0.0	physiology	RRS7-RRS8	auto_detector
-0.168333	0.0	physiology	RAH8-RAH9	auto_detector
-0.171667	0.0	physiology	LAH8-LAH9	auto_detector
-0.171667	0.0	physiology	LAH11-LAH12	auto_detector
-0.171667	0.0	physiology	LPH6-LPH7	auto_detector
-0.171667	0.0	physiology	RAH8-RAH9	auto_detector
-0.171667	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.172500	0.0	pathology_ied	RAM8-RAM9	auto_detector
-0.174167	0.0	pathology_ied	RAM1-RAM2	auto_detector
-0.174167	0.0	pathology_ied	RAM4-RAM5	auto_detector
-0.174167	0.0	pathology_ied	RAM5-RAM6	auto_detector
-0.174167	0.0	pathology_ied	RAH2-RAH3	auto_detector
-0.176667	0.0	physiology	RAH8-RAH9	auto_detector
-0.177500	0.0	physiology	RRS13-RRS14	auto_detector
-0.177500	0.0	physiology	RRS14-RRS15	auto_detector
-0.180833	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.180833	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.181667	0.0	pathology_ied	RLIN9-RLIN10	auto_detector
-0.182500	0.0	pathology_ied	RLIN10-RLIN11	auto_detector
-0.190833	0.0	physiology	LAH7-LAH8	auto_detector
-0.192500	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.196667	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.196667	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.196667	0.0	pathology_ied	RLIN2-RLIN3	auto_detector
-0.197500	0.0	pathology_ied	RAH1-RAH2	auto_detector
-0.197500	0.0	pathology_ied	RAH2-RAH3	auto_detector
-0.198333	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.198333	0.0	physiology	RPH11-RPH12	auto_detector
-0.199167	0.0	pathology_ied	RAH8-RAH9	auto_detector
-0.199167	0.0	pathology_ied	RPH7-RPH8	auto_detector
-0.199167	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.199167	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.199167	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.199167	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.204167	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.204167	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.204167	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.208333	0.0	pathology_ied	RLIN10-RLIN11	auto_detector
-0.209167	0.0	physiology	ROF12-ROF13	auto_detector
-0.212500	0.0	pathology_ied	RLIN4-RLIN5	auto_detector
-0.213333	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.213333	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.213333	0.0	physiology	RPH10-RPH11	auto_detector
-0.217500	0.0	class_0	RAH8-RAH9	auto_detector
-0.220833	0.0	pathology_ied	RLIN9-RLIN10	auto_detector
-0.220833	0.0	pathology_ied	RLIN10-RLIN11	auto_detector
-0.220833	0.0	pathology_ied	RLIN11-RLIN12	auto_detector
-0.224167	0.0	pathology_ied	RAM11-RAM12	auto_detector
-0.224167	0.0	pathology_ied	RLIN9-RLIN10	auto_detector
-0.224167	0.0	pathology_ied	RLIN10-RLIN11	auto_detector
-0.224167	0.0	pathology_ied	RLIN11-RLIN12	auto_detector
-0.225000	0.0	pathology_ied	RAM10-RAM11	auto_detector
-0.228333	0.0	physiology	RRS14-RRS15	auto_detector
-0.229167	0.0	physiology	RLIN11-RLIN12	auto_detector
-0.233333	0.0	physiology	LAH7-LAH8	auto_detector
-0.235000	0.0	pathology_ied	RRS13-RRS14	auto_detector
-0.235000	0.0	pathology_ied	RRS14-RRS15	auto_detector
-0.235833	0.0	pathology_ied	RRS15-RRS16	auto_detector
-0.236667	0.0	class_0	RLIN2-RLIN3	auto_detector
-0.241667	0.0	pathology_ied	RLIN4-RLIN5	auto_detector
-0.242500	0.0	physiology	LAH7-LAH8	auto_detector
-0.242500	0.0	pathology_ied	RLIN4-RLIN5	auto_detector
-0.248333	0.0	pathology_ied	RLIN2-RLIN3	auto_detector
-0.250000	0.0	physiology	RAM6-RAM7	auto_detector
-0.253333	0.0	physiology	LAH7-LAH8	auto_detector
-0.253333	0.0	physiology	LAH8-LAH9	auto_detector
-0.253333	0.0	physiology	LAH11-LAH12	auto_detector
-0.254167	0.0	artifact	RAM11-RAM12	auto_detector
-0.255000	0.0	class_0	RAM11-RAM12	auto_detector
-0.255000	0.0	physiology	RLIN8-RLIN9	auto_detector
-0.255000	0.0	physiology	RLIN9-RLIN10	auto_detector
-0.257500	0.0	artifact	RAM11-RAM12	auto_detector
-0.257500	0.0	pathology_ied	RLIN2-RLIN3	auto_detector
-0.259167	0.0	artifact	RAM11-RAM12	auto_detector
-0.259167	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.259167	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.259167	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.260000	0.0	class_0	RAM11-RAM12	auto_detector
-0.260833	0.0	artifact	RAM11-RAM12	auto_detector
-0.261667	0.0	pathology_ied	RAM4-RAM5	auto_detector
-0.261667	0.0	pathology_ied	RAH1-RAH2	auto_detector
-0.261667	0.0	pathology_ied	RAH2-RAH3	auto_detector
-0.261667	0.0	pathology_ied	RAH3-RAH4	auto_detector
-0.262500	0.0	artifact	RAM11-RAM12	auto_detector
-0.265000	0.0	class_0	RAM9-RAM10	auto_detector
-0.266667	0.0	artifact	RAM11-RAM12	auto_detector
-0.266667	0.0	pathology_ied	RLIN1-RLIN2	auto_detector
-0.268333	0.0	physiology	LAH7-LAH8	auto_detector
-0.268333	0.0	physiology	LAH11-LAH12	auto_detector
-0.268333	0.0	physiology	LPH9-LPH10	auto_detector
-0.270833	0.0	artifact	RAM11-RAM12	auto_detector
-0.271667	0.0	artifact	RAM11-RAM12	auto_detector
-0.272500	0.0	pathology_ied	LPH11-LPH12	auto_detector
-0.275833	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.278333	0.0	physiology	LAH8-LAH9	auto_detector
-0.278333	0.0	physiology	RLIN8-RLIN9	auto_detector
-0.278333	0.0	physiology	RLIN9-RLIN10	auto_detector
-0.279167	0.0	physiology	LAH2-LAH3	auto_detector
-0.282500	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.282500	0.0	pathology_ied	RRS10-RRS11	auto_detector
-0.282500	0.0	pathology_ied	RRS11-RRS12	auto_detector
-0.282500	0.0	pathology_ied	RRS12-RRS13	auto_detector
-0.282500	0.0	pathology_ied	RRS13-RRS14	auto_detector
-0.282500	0.0	pathology_ied	RRS14-RRS15	auto_detector
-0.282500	0.0	pathology_ied	RRS15-RRS16	auto_detector
-0.285833	0.0	physiology	LAH8-LAH9	auto_detector
-0.285833	0.0	physiology	LAH9-LAH10	auto_detector
-0.285833	0.0	physiology	LAH10-LAH11	auto_detector
-0.287500	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.287500	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.290000	0.0	pathology_ied	RAM1-RAM2	auto_detector
-0.290000	0.0	physiology	RAH3-RAH4	auto_detector
-0.290833	0.0	physiology	RAH8-RAH9	auto_detector
-0.292500	0.0	pathology_ied	RAM10-RAM11	auto_detector
-0.299167	0.0	physiology	RLIN9-RLIN10	auto_detector
-0.299167	0.0	physiology	RLIN10-RLIN11	auto_detector
-0.301667	0.0	physiology	LAH7-LAH8	auto_detector
-0.301667	0.0	physiology	LAH8-LAH9	auto_detector
-0.301667	0.0	physiology	LAH10-LAH11	auto_detector
-0.301667	0.0	physiology	LAH11-LAH12	auto_detector
-0.301667	0.0	physiology	LPH9-LPH10	auto_detector
-0.301667	0.0	physiology	RRS10-RRS11	auto_detector
-0.301667	0.0	physiology	RRS11-RRS12	auto_detector
-0.301667	0.0	pathology_ied	RRS13-RRS14	auto_detector
-0.301667	0.0	pathology_ied	RRS14-RRS15	auto_detector
-0.305833	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.305833	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.305833	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.310833	0.0	physiology	LPH6-LPH7	auto_detector
-0.310833	0.0	physiology	LPH7-LPH8	auto_detector
-0.310833	0.0	physiology	LPH8-LPH9	auto_detector
-0.310833	0.0	pathology_ied	LPH11-LPH12	auto_detector
-0.311667	0.0	physiology	LAH7-LAH8	auto_detector
-0.311667	0.0	physiology	LPH10-LPH11	auto_detector
-0.312500	0.0	pathology_ied	RAM1-RAM2	auto_detector
-0.312500	0.0	pathology_ied	RAM2-RAM3	auto_detector
-0.312500	0.0	pathology_ied	RAM3-RAM4	auto_detector
-0.312500	0.0	pathology_ied	RAH1-RAH2	auto_detector
-0.312500	0.0	pathology_ied	RAH2-RAH3	auto_detector
-0.315833	0.0	pathology_ied	RLIN2-RLIN3	auto_detector
-0.315833	0.0	physiology	RRS13-RRS14	auto_detector
-0.315833	0.0	physiology	RRS14-RRS15	auto_detector
-0.320833	0.0	physiology	RAH8-RAH9	auto_detector
-0.328333	0.0	pathology_ied	RAM1-RAM2	auto_detector
-0.332500	0.0	physiology	LAH7-LAH8	auto_detector
-0.332500	0.0	physiology	LAH8-LAH9	auto_detector
-0.332500	0.0	physiology	LAH11-LAH12	auto_detector
-0.334167	0.0	pathology_ied	RAH1-RAH2	auto_detector
-0.334167	0.0	pathology_ied	RAH2-RAH3	auto_detector
-0.334167	0.0	pathology_ied	ROF7-ROF8	auto_detector
-0.337500	0.0	physiology	LAH11-LAH12	auto_detector
-0.338333	0.0	pathology_ied	RRS14-RRS15	auto_detector
-0.338333	0.0	pathology_ied	RRS15-RRS16	auto_detector
-0.340000	0.0	pathology_ied	RAM1-RAM2	auto_detector
-0.340000	0.0	pathology_ied	RAH2-RAH3	auto_detector
-0.343333	0.0	physiology	RRS12-RRS13	auto_detector
-0.344167	0.0	pathology_ied	RLIN1-RLIN2	auto_detector
-0.345833	0.0	pathology_ied	RLIN3-RLIN4	auto_detector
-0.346667	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.346667	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.347500	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.347500	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.347500	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.347500	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.348333	0.0	physiology	RAM11-RAM12	auto_detector
-0.348333	0.0	pathology_ied	RPH7-RPH8	auto_detector
-0.348333	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.348333	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.348333	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.349167	0.0	physiology	LAH10-LAH11	auto_detector
-0.349167	0.0	physiology	RLIN9-RLIN10	auto_detector
-0.349167	0.0	physiology	RLIN11-RLIN12	auto_detector
-0.353333	0.0	pathology_ied	RPH7-RPH8	auto_detector
-0.353333	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.353333	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.353333	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.355000	0.0	class_0	RAH8-RAH9	auto_detector
-0.355000	0.0	pathology_ied	RPH7-RPH8	auto_detector
-0.355000	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.355000	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.355000	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.355833	0.0	pathology_ied	RAM1-RAM2	auto_detector
-0.355833	0.0	pathology_ied	RAM3-RAM4	auto_detector
-0.355833	0.0	pathology_ied	RAM4-RAM5	auto_detector
-0.355833	0.0	pathology_ied	RAM5-RAM6	auto_detector
-0.355833	0.0	pathology_ied	RAM6-RAM7	auto_detector
-0.355833	0.0	pathology_ied	RAH2-RAH3	auto_detector
-0.355833	0.0	physiology	RAH3-RAH4	auto_detector
-0.355833	0.0	pathology_ied	RAH4-RAH5	auto_detector
-0.364167	0.0	pathology_ied	RPH7-RPH8	auto_detector
-0.364167	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.364167	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.370833	0.0	physiology	RAH3-RAH4	auto_detector
-0.371667	0.0	physiology	RPH9-RPH10	auto_detector
-0.372500	0.0	physiology	LPH7-LPH8	auto_detector
-0.375000	0.0	pathology_ied	RLIN9-RLIN10	auto_detector
-0.375000	0.0	pathology_ied	RLIN10-RLIN11	auto_detector
-0.377500	0.0	physiology	LAH11-LAH12	auto_detector
-0.382500	0.0	class_0	LAH7-LAH8	auto_detector
-0.382500	0.0	physiology	LPH8-LPH9	auto_detector
-0.382500	0.0	physiology	LPH9-LPH10	auto_detector
-0.382500	0.0	pathology_ied	LPH11-LPH12	auto_detector
-0.384167	0.0	class_0	RAM11-RAM12	auto_detector
-0.385000	0.0	pathology_ied	RLIN1-RLIN2	auto_detector
-0.386667	0.0	physiology	LPH9-LPH10	auto_detector
-0.386667	0.0	physiology	RRS11-RRS12	auto_detector
-0.386667	0.0	physiology	RRS12-RRS13	auto_detector
-0.387500	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.387500	0.0	pathology_ied	RLIN4-RLIN5	auto_detector
-0.388333	0.0	class_0	LPH1-LPH2	auto_detector
-0.390000	0.0	class_0	RAH7-RAH8	auto_detector
-0.390000	0.0	physiology	RPH11-RPH12	auto_detector
-0.390833	0.0	artifact	RLIN2-RLIN3	auto_detector
-0.392500	0.0	pathology_ied	RPH7-RPH8	auto_detector
-0.392500	0.0	pathology_ied	RPH8-RPH9	auto_detector
-0.392500	0.0	pathology_ied	RPH9-RPH10	auto_detector
-0.392500	0.0	pathology_ied	RPH10-RPH11	auto_detector
-0.396667	0.0	class_0	RAM4-RAM5	auto_detector
-0.396667	0.0	class_0	RAH2-RAH3	auto_detector
-0.396667	0.0	class_0	RAH3-RAH4	auto_detector
-0.396667	0.0	class_0	RAH4-RAH5	auto_detector
+onset	duration	trial_type	channel	annotator	detection
+2.387500	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+2.387500	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+2.390833	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+2.390833	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+2.600833	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+2.600833	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+2.963333	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+2.963333	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+2.963333	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+2.963333	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+3.173333	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+3.173333	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+5.218333	0.000000	physiology	RAH8-RAH9	bruzzone	automatic
+5.218333	0.000000	physiology	RAH8-RAH9	mitro	automatic
+8.324167	0.000000	pathology_ied	RLIN1-RLIN2	bruzzone	automatic
+8.324167	0.000000	pathology_ied	RLIN1-RLIN2	mitro	automatic
+18.811667	0.000000	physiology	RLIN9-RLIN10	bruzzone	automatic
+18.811667	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+18.812500	0.000000	physiology	RLIN12-RLIN13	bruzzone	automatic
+18.812500	0.000000	physiology	RLIN12-RLIN13	mitro	automatic
+18.813333	0.000000	physiology	RLIN10-RLIN11	bruzzone	automatic
+18.813333	0.000000	physiology	RLIN10-RLIN11	mitro	automatic
+19.747500	0.000000	pathology_ied	LPH11-LPH12	bruzzone	automatic
+19.747500	0.000000	physiology	LPH11-LPH12	mitro	automatic
+19.942500	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+19.942500	0.000000	physiology	LAH7-LAH8	mitro	automatic
+19.950833	0.000000	physiology	LAH8-LAH9	bruzzone	automatic
+19.950833	0.000000	physiology	LAH8-LAH9	mitro	automatic
+21.377500	0.000000	pathology_ied	RAM1-RAM2	bruzzone	automatic
+21.377500	0.000000	pathology_ied	RAM1-RAM2	mitro	automatic
+21.382500	0.000000	pathology_ied	RAM2-RAM3	bruzzone	automatic
+21.382500	0.000000	pathology_ied	RAM2-RAM3	mitro	automatic
+21.415833	0.000000	pathology_ied	ROF7-ROF8	bruzzone	automatic
+21.415833	0.000000	physiology	ROF7-ROF8	mitro	automatic
+21.457500	0.000000	pathology_ied	RPH2-RPH3	bruzzone	automatic
+21.457500	0.000000	physiology	RPH2-RPH3	mitro	automatic
+21.492500	0.000000	pathology_ied	RAM11-RAM12	bruzzone	automatic
+21.492500	0.000000	pathology_ied	RAM11-RAM12	mitro	automatic
+21.503333	0.000000	pathology_ied	RAH3-RAH4	bruzzone	automatic
+21.503333	0.000000	pathology_ied	RAH3-RAH4	mitro	automatic
+21.517500	0.000000	pathology_ied	RAH8-RAH9	bruzzone	automatic
+21.517500	0.000000	physiology	RAH8-RAH9	mitro	automatic
+21.557500	0.000000	pathology_ied	RAM3-RAM4	bruzzone	automatic
+21.557500	0.000000	pathology_ied	RAM3-RAM4	mitro	automatic
+21.564167	0.000000	physiology	RAH7-RAH8	bruzzone	automatic
+21.564167	0.000000	physiology	RAH7-RAH8	mitro	automatic
+21.566667	0.000000	pathology_ied	RAM5-RAM6	bruzzone	automatic
+21.566667	0.000000	pathology_ied	RAM5-RAM6	mitro	automatic
+21.568333	0.000000	pathology_ied	RAM7-RAM8	bruzzone	automatic
+21.568333	0.000000	pathology_ied	RAM8-RAM9	bruzzone	automatic
+21.568333	0.000000	pathology_ied	RAM7-RAM8	mitro	automatic
+21.568333	0.000000	pathology_ied	RAM8-RAM9	mitro	automatic
+21.573333	0.000000	pathology_ied	RAM6-RAM7	bruzzone	automatic
+21.573333	0.000000	pathology_ied	RAM6-RAM7	mitro	automatic
+21.595000	0.000000	pathology_ied	RAH4-RAH5	bruzzone	automatic
+21.595000	0.000000	pathology_ied	RAH4-RAH5	mitro	automatic
+21.737500	0.000000	pathology_ied	RAM9-RAM10	bruzzone	automatic
+21.737500	0.000000	pathology_ied	RAM9-RAM10	mitro	automatic
+25.578333	0.000000	physiology	LAH10-LAH11	bruzzone	automatic
+25.578333	0.000000	physiology	LAH10-LAH11	mitro	automatic
+31.307500	0.000000	pathology_ied	RAM1-RAM2	bruzzone	automatic
+31.307500	0.000000	physiology	RAM1-RAM2	mitro	automatic
+39.240833	0.000000	pathology_ied	RAM10-RAM11	bruzzone	automatic
+39.240833	0.000000	physiology	RAM10-RAM11	mitro	automatic
+47.934167	0.000000	pathology_ied	RAH8-RAH9	bruzzone	automatic
+47.934167	0.000000	physiology	RAH8-RAH9	mitro	automatic
+47.987500	0.000000	pathology_ied	RAM9-RAM10	bruzzone	automatic
+47.987500	0.000000	physiology	RAM9-RAM10	mitro	automatic
+48.075000	0.000000	physiology	RPH10-RPH11	bruzzone	automatic
+48.075000	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+48.120000	0.000000	physiology	RAM6-RAM7	bruzzone	automatic
+48.120000	0.000000	physiology	RAM6-RAM7	mitro	automatic
+48.140000	0.000000	physiology	RAH7-RAH8	bruzzone	automatic
+48.140000	0.000000	physiology	RAH7-RAH8	mitro	automatic
+48.240000	0.000000	pathology_ied	RPH7-RPH8	bruzzone	automatic
+48.240000	0.000000	pathology_ied	RPH7-RPH8	mitro	automatic
+48.340000	0.000000	pathology_ied	RPH4-RPH5	bruzzone	automatic
+48.340000	0.000000	physiology	RPH4-RPH5	mitro	automatic
+49.163333	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+49.163333	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+49.164167	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+49.164167	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+49.186667	0.000000	pathology_ied	RPH7-RPH8	bruzzone	automatic
+49.186667	0.000000	pathology_ied	RPH7-RPH8	mitro	automatic
+49.456667	0.000000	physiology	RPH10-RPH11	bruzzone	automatic
+49.456667	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+54.520833	0.000000	physiology	RRS7-RRS8	bruzzone	automatic
+54.520833	0.000000	physiology	RRS7-RRS8	mitro	automatic
+58.771667	0.000000	pathology_ied	RLIN10-RLIN11	bruzzone	automatic
+58.771667	0.000000	physiology	RLIN10-RLIN11	mitro	automatic
+58.775000	0.000000	pathology_ied	RLIN8-RLIN9	bruzzone	automatic
+58.775000	0.000000	physiology	RLIN8-RLIN9	mitro	automatic
+58.775833	0.000000	pathology_ied	RLIN9-RLIN10	bruzzone	automatic
+58.775833	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+58.981481	0.000000	pathology_ied	RAH3-RAH4	mitro	manual
+58.990300	0.000000	pathology_ied	RAH2-RAH3	mitro	manual
+58.990300	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+59.007937	0.000000	pathology_ied	RAH1-RAH2	mitro	manual
+62.855833	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+62.855833	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+63.210000	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+63.210000	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+63.210000	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+63.210000	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+63.377500	0.000000	physiology	RPH10-RPH11	bruzzone	automatic
+63.377500	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+63.487654	0.000000	pathology_ied	RPH7-RPH8	mitro	manual
+66.779167	0.000000	pathology_ied	RLIN4-RLIN5	bruzzone	automatic
+66.779167	0.000000	pathology_ied	RLIN4-RLIN5	mitro	automatic
+69.212500	0.000000	physiology	RAM11-RAM12	bruzzone	automatic
+69.212500	0.000000	physiology	RAM11-RAM12	mitro	automatic
+70.675833	0.000000	physiology	RLIN9-RLIN10	bruzzone	automatic
+70.675833	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+72.111667	0.000000	physiology	RRS15-RRS16	bruzzone	automatic
+72.111667	0.000000	physiology	RRS15-RRS16	mitro	automatic
+74.212500	0.000000	physiology	LAH11-LAH12	bruzzone	automatic
+74.212500	0.000000	physiology	LAH11-LAH12	mitro	automatic
+74.297500	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+74.297500	0.000000	physiology	LAH7-LAH8	mitro	automatic
+74.329167	0.000000	physiology	LAH8-LAH9	bruzzone	automatic
+74.329167	0.000000	physiology	LAH8-LAH9	mitro	automatic
+75.417500	0.000000	pathology_ied	RLIN4-RLIN5	bruzzone	automatic
+75.417500	0.000000	physiology	RLIN4-RLIN5	mitro	automatic
+77.897500	0.000000	physiology	RLIN8-RLIN9	bruzzone	automatic
+77.897500	0.000000	physiology	RLIN8-RLIN9	mitro	automatic
+78.442500	0.000000	physiology	RAH7-RAH8	bruzzone	automatic
+78.442500	0.000000	physiology	RAH7-RAH8	mitro	automatic
+79.889167	0.000000	physiology	RLIN10-RLIN11	bruzzone	automatic
+79.889167	0.000000	physiology	RLIN10-RLIN11	mitro	automatic
+81.035833	0.000000	physiology	RPH6-RPH7	bruzzone	automatic
+81.035833	0.000000	physiology	RPH6-RPH7	mitro	automatic
+84.475000	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+84.475000	0.000000	physiology	LAH7-LAH8	mitro	automatic
+87.714167	0.000000	pathology_ied	RAM11-RAM12	bruzzone	automatic
+87.714167	0.000000	physiology	RAM11-RAM12	mitro	automatic
+87.752500	0.000000	physiology	RAH7-RAH8	bruzzone	automatic
+87.752500	0.000000	physiology	RAH7-RAH8	mitro	automatic
+87.793333	0.000000	pathology_ied	RAM10-RAM11	bruzzone	automatic
+87.793333	0.000000	physiology	RAM10-RAM11	mitro	automatic
+87.812500	0.000000	pathology_ied	RAM8-RAM9	bruzzone	automatic
+87.812500	0.000000	physiology	RAM8-RAM9	mitro	automatic
+87.990000	0.000000	pathology_ied	RRS13-RRS14	bruzzone	automatic
+87.990000	0.000000	physiology	RRS13-RRS14	mitro	automatic
+88.003333	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+88.003333	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+88.006667	0.000000	pathology_ied	RRS14-RRS15	bruzzone	automatic
+88.006667	0.000000	physiology	RRS14-RRS15	mitro	automatic
+88.009167	0.000000	pathology_ied	RRS15-RRS16	bruzzone	automatic
+88.009167	0.000000	physiology	RRS15-RRS16	mitro	automatic
+88.147500	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+88.147500	0.000000	physiology	LAH7-LAH8	mitro	automatic
+88.905000	0.000000	pathology_ied	RRS13-RRS14	bruzzone	automatic
+88.905000	0.000000	physiology	RRS13-RRS14	mitro	automatic
+88.910833	0.000000	pathology_ied	RRS14-RRS15	bruzzone	automatic
+88.910833	0.000000	physiology	RRS14-RRS15	mitro	automatic
+91.606667	0.000000	physiology	LPH11-LPH12	bruzzone	automatic
+91.606667	0.000000	physiology	LPH11-LPH12	mitro	automatic
+91.612500	0.000000	physiology	LPH9-LPH10	bruzzone	automatic
+91.612500	0.000000	physiology	LPH9-LPH10	mitro	automatic
+98.019167	0.000000	pathology_ied	RAH8-RAH9	bruzzone	automatic
+98.019167	0.000000	physiology	RAH8-RAH9	mitro	automatic
+98.111667	0.000000	physiology	RAH7-RAH8	bruzzone	automatic
+98.111667	0.000000	physiology	RAH7-RAH8	mitro	automatic
+99.836667	0.000000	physiology	LAH8-LAH9	bruzzone	automatic
+99.836667	0.000000	physiology	LAH8-LAH9	mitro	automatic
+104.695767	0.000000	pathology_ied	RAH3-RAH4	mitro	manual
+104.880952	0.000000	pathology_ied	RAH2-RAH3	mitro	manual
+105.030864	0.000000	pathology_ied	RAH1-RAH2	mitro	manual
+105.101411	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+105.435833	0.000000	pathology_ied	RLIN2-RLIN3	bruzzone	automatic
+105.435833	0.000000	pathology_ied	RLIN2-RLIN3	mitro	automatic
+105.683422	0.000000	pathology_ied	RAH3-RAH4	mitro	manual
+105.868607	0.000000	pathology_ied	RAH2-RAH3	mitro	manual
+105.903880	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+106.036155	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+106.089065	0.000000	pathology_ied	RAH1-RAH2	mitro	manual
+106.415000	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+106.415000	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+106.459436	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+107.032628	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+107.588183	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+108.179012	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+108.655203	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+108.920833	0.000000	pathology_ied	RAM11-RAM12	bruzzone	automatic
+108.920833	0.000000	physiology	RAM11-RAM12	mitro	automatic
+108.974167	0.000000	physiology	RAH7-RAH8	bruzzone	automatic
+108.974167	0.000000	physiology	RAH7-RAH8	mitro	automatic
+109.006667	0.000000	physiology	RAH8-RAH9	bruzzone	automatic
+109.006667	0.000000	physiology	RAH8-RAH9	mitro	automatic
+117.360000	0.000000	physiology	LAH11-LAH12	bruzzone	automatic
+117.360000	0.000000	physiology	LAH11-LAH12	mitro	automatic
+118.344167	0.000000	physiology	RAH8-RAH9	bruzzone	automatic
+118.344167	0.000000	physiology	RAH8-RAH9	mitro	automatic
+122.057500	0.000000	pathology_ied	RLIN4-RLIN5	bruzzone	automatic
+122.057500	0.000000	pathology_ied	RLIN4-RLIN5	mitro	automatic
+123.163333	0.000000	pathology_ied	RLIN2-RLIN3	bruzzone	automatic
+123.163333	0.000000	pathology_ied	RLIN2-RLIN3	mitro	automatic
+123.445833	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+123.445833	0.000000	physiology	LAH7-LAH8	mitro	automatic
+123.490000	0.000000	physiology	LAH9-LAH10	bruzzone	automatic
+123.490000	0.000000	physiology	LAH9-LAH10	mitro	automatic
+123.496473	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+123.631667	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+123.631667	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+123.999118	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+124.416667	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+124.416667	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+124.430833	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+124.430833	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+124.456667	0.000000	physiology	RPH10-RPH11	bruzzone	automatic
+124.456667	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+126.875833	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+126.875833	0.000000	physiology	LAH7-LAH8	mitro	automatic
+129.933333	0.000000	pathology_ied	RLIN4-RLIN5	bruzzone	automatic
+129.933333	0.000000	pathology_ied	RLIN4-RLIN5	mitro	automatic
+131.566667	0.000000	physiology	RAH8-RAH9	bruzzone	automatic
+131.566667	0.000000	physiology	RAH8-RAH9	mitro	automatic
+131.651667	0.000000	pathology_ied	RAM7-RAM8	bruzzone	automatic
+131.651667	0.000000	physiology	RAM7-RAM8	mitro	automatic
+131.661667	0.000000	pathology_ied	RAM8-RAM9	bruzzone	automatic
+131.661667	0.000000	physiology	RAM8-RAM9	mitro	automatic
+131.675833	0.000000	pathology_ied	RAM10-RAM11	bruzzone	automatic
+131.675833	0.000000	physiology	RAM10-RAM11	mitro	automatic
+131.705000	0.000000	pathology_ied	RAM11-RAM12	bruzzone	automatic
+131.705000	0.000000	physiology	RAM11-RAM12	mitro	automatic
+132.740833	0.000000	pathology_ied	RLIN1-RLIN2	bruzzone	automatic
+132.740833	0.000000	pathology_ied	RLIN1-RLIN2	mitro	automatic
+133.479167	0.000000	pathology_ied	RLIN2-RLIN3	bruzzone	automatic
+133.479167	0.000000	pathology_ied	RLIN2-RLIN3	mitro	automatic
+134.076667	0.000000	pathology_ied	RLIN2-RLIN3	bruzzone	automatic
+134.076667	0.000000	pathology_ied	RLIN2-RLIN3	mitro	automatic
+134.491667	0.000000	physiology	RLIN9-RLIN10	bruzzone	automatic
+134.491667	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+136.351667	0.000000	physiology	LAH8-LAH9	bruzzone	automatic
+136.351667	0.000000	physiology	LAH8-LAH9	mitro	automatic
+136.657500	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+136.657500	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+140.048501	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+140.240833	0.000000	pathology_ied	RAH1-RAH2	bruzzone	automatic
+140.240833	0.000000	pathology_ied	RAH1-RAH2	mitro	automatic
+140.241667	0.000000	pathology_ied	RAH2-RAH3	bruzzone	automatic
+140.241667	0.000000	pathology_ied	RAH2-RAH3	mitro	automatic
+140.259167	0.000000	pathology_ied	RAH3-RAH4	bruzzone	automatic
+140.259167	0.000000	pathology_ied	RAH3-RAH4	mitro	automatic
+140.310833	0.000000	pathology_ied	ROF6-ROF7	bruzzone	automatic
+140.310833	0.000000	physiology	ROF6-ROF7	mitro	automatic
+140.611667	0.000000	pathology_ied	RLIN4-RLIN5	bruzzone	automatic
+140.611667	0.000000	pathology_ied	RLIN4-RLIN5	mitro	automatic
+140.753968	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+146.790000	0.000000	physiology	RAH8-RAH9	bruzzone	automatic
+146.790000	0.000000	physiology	RAH8-RAH9	mitro	automatic
+146.831667	0.000000	pathology_ied	RAM9-RAM10	bruzzone	automatic
+146.831667	0.000000	pathology_ied	RAM9-RAM10	mitro	automatic
+146.840833	0.000000	pathology_ied	RAM11-RAM12	bruzzone	automatic
+146.840833	0.000000	pathology_ied	RAM11-RAM12	mitro	automatic
+146.853333	0.000000	pathology_ied	RAM10-RAM11	bruzzone	automatic
+146.853333	0.000000	pathology_ied	RAM10-RAM11	mitro	automatic
+147.289167	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+147.289167	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+149.646667	0.000000	pathology_ied	RAM11-RAM12	bruzzone	automatic
+149.646667	0.000000	physiology	RAM11-RAM12	mitro	automatic
+151.766667	0.000000	physiology	RLIN9-RLIN10	bruzzone	automatic
+151.766667	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+154.570833	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+154.570833	0.000000	physiology	LAH7-LAH8	mitro	automatic
+155.682500	0.000000	physiology	RRS4-RRS5	bruzzone	automatic
+155.682500	0.000000	physiology	RRS4-RRS5	mitro	automatic
+156.997354	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+157.010000	0.000000	physiology	RAH8-RAH9	bruzzone	automatic
+157.010000	0.000000	physiology	RAH8-RAH9	mitro	automatic
+157.109167	0.000000	physiology	RAM6-RAM7	bruzzone	automatic
+157.109167	0.000000	physiology	RAM6-RAM7	mitro	automatic
+157.720459	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+161.688333	0.000000	pathology_ied	RRS13-RRS14	bruzzone	automatic
+161.688333	0.000000	pathology_ied	RRS14-RRS15	bruzzone	automatic
+161.688333	0.000000	physiology	RRS13-RRS14	mitro	automatic
+161.688333	0.000000	physiology	RRS14-RRS15	mitro	automatic
+163.082011	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+163.187500	0.000000	pathology_ied	RAH1-RAH2	bruzzone	automatic
+163.187500	0.000000	pathology_ied	RAH1-RAH2	mitro	automatic
+163.212500	0.000000	pathology_ied	ROF7-ROF8	bruzzone	automatic
+163.212500	0.000000	physiology	ROF7-ROF8	mitro	automatic
+163.290000	0.000000	pathology_ied	RAM1-RAM2	bruzzone	automatic
+163.290000	0.000000	pathology_ied	RAM1-RAM2	mitro	automatic
+163.619929	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+170.892500	0.000000	physiology	LAH8-LAH9	bruzzone	automatic
+170.892500	0.000000	physiology	LAH8-LAH9	mitro	automatic
+171.057500	0.000000	artifact	RAM11-RAM12	bruzzone	automatic
+171.057500	0.000000	artifact	RAM11-RAM12	mitro	automatic
+175.374780	0.000000	pathology_ied	LPH1-LPH2	mitro	manual
+176.341667	0.000000	physiology	RLIN10-RLIN11	bruzzone	automatic
+176.341667	0.000000	physiology	RLIN10-RLIN11	mitro	automatic
+177.059083	0.000000	pathology_ied	LPH1-LPH2	mitro	manual
+177.820000	0.000000	physiology	RLIN10-RLIN11	bruzzone	automatic
+177.820000	0.000000	physiology	RLIN10-RLIN11	mitro	automatic
+179.457500	0.000000	artifact	RAM11-RAM12	bruzzone	automatic
+179.457500	0.000000	artifact	RAM11-RAM12	mitro	automatic
+185.436667	0.000000	physiology	RLIN9-RLIN10	bruzzone	automatic
+185.436667	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+188.553333	0.000000	pathology_ied	RRS4-RRS5	bruzzone	automatic
+188.553333	0.000000	pathology_ied	RRS4-RRS5	mitro	automatic
+188.561667	0.000000	pathology_ied	RRS1-RRS2	bruzzone	automatic
+188.561667	0.000000	pathology_ied	RRS1-RRS2	mitro	automatic
+189.835000	0.000000	pathology_ied	RLIN4-RLIN5	bruzzone	automatic
+189.835000	0.000000	pathology_ied	RLIN4-RLIN5	mitro	automatic
+190.401235	0.000000	pathology_ied	RRS3-RRS4	mitro	manual
+190.427690	0.000000	pathology_ied	RRS2-RRS3	mitro	manual
+190.471781	0.000000	pathology_ied	RRS4-RRS5	mitro	manual
+190.595238	0.000000	pathology_ied	RRS1-RRS2	mitro	manual
+190.983245	0.000000	pathology_ied	RRS2-RRS3	mitro	manual
+191.018519	0.000000	pathology_ied	RRS3-RRS4	mitro	manual
+191.018519	0.000000	pathology_ied	RRS4-RRS5	mitro	manual
+191.089065	0.000000	pathology_ied	RRS1-RRS2	mitro	manual
+193.435833	0.000000	physiology	RLIN9-RLIN10	bruzzone	automatic
+193.435833	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+198.667500	0.000000	physiology	RRS7-RRS8	bruzzone	automatic
+198.667500	0.000000	physiology	RRS7-RRS8	mitro	automatic
+198.862500	0.000000	pathology_ied	RAM10-RAM11	bruzzone	automatic
+198.862500	0.000000	physiology	RAM10-RAM11	mitro	automatic
+203.438333	0.000000	physiology	RAH8-RAH9	bruzzone	automatic
+203.438333	0.000000	physiology	RAH8-RAH9	mitro	automatic
+207.182540	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+207.208995	0.000000	pathology_ied	RAH1-RAH2	mitro	manual
+207.270723	0.000000	pathology_ied	RAH2-RAH3	mitro	manual
+207.393333	0.000000	physiology	LPH6-LPH7	bruzzone	automatic
+207.393333	0.000000	physiology	LPH6-LPH7	mitro	automatic
+207.401667	0.000000	physiology	LAH11-LAH12	bruzzone	automatic
+207.401667	0.000000	physiology	LAH11-LAH12	mitro	automatic
+207.405833	0.000000	physiology	LAH8-LAH9	bruzzone	automatic
+207.405833	0.000000	physiology	LAH8-LAH9	mitro	automatic
+207.632275	0.000000	pathology_ied	RAH1-RAH2	mitro	manual
+207.685185	0.000000	pathology_ied	RAH2-RAH3	mitro	manual
+207.773369	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+207.845000	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+207.845000	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+207.927500	0.000000	physiology	RAH8-RAH9	bruzzone	automatic
+207.927500	0.000000	physiology	RAH8-RAH9	mitro	automatic
+208.036667	0.000000	pathology_ied	RAM8-RAM9	bruzzone	automatic
+208.036667	0.000000	pathology_ied	RAM8-RAM9	mitro	automatic
+210.365961	0.000000	pathology_ied	RAH3-RAH4	mitro	manual
+210.427690	0.000000	pathology_ied	RAH1-RAH2	mitro	manual
+210.471781	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+210.692500	0.000000	pathology_ied	RAH2-RAH3	bruzzone	automatic
+210.692500	0.000000	pathology_ied	RAH2-RAH3	mitro	automatic
+210.759167	0.000000	pathology_ied	RAM1-RAM2	bruzzone	automatic
+210.759167	0.000000	pathology_ied	RAM1-RAM2	mitro	automatic
+210.770833	0.000000	pathology_ied	RAM5-RAM6	bruzzone	automatic
+210.770833	0.000000	pathology_ied	RAM5-RAM6	mitro	automatic
+210.779167	0.000000	pathology_ied	RAM4-RAM5	bruzzone	automatic
+210.779167	0.000000	pathology_ied	RAM4-RAM5	mitro	automatic
+210.930335	0.000000	pathology_ied	RAH1-RAH2	mitro	manual
+211.027337	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+211.089065	0.000000	pathology_ied	RAH3-RAH4	mitro	manual
+212.914462	0.000000	pathology_ied	LPH3-LPH4	mitro	manual
+213.478836	0.000000	pathology_ied	LPH3-LPH4	mitro	manual
+213.967500	0.000000	physiology	RAH8-RAH9	bruzzone	automatic
+213.967500	0.000000	physiology	RAH8-RAH9	mitro	automatic
+214.887500	0.000000	physiology	RRS13-RRS14	bruzzone	automatic
+214.887500	0.000000	physiology	RRS13-RRS14	mitro	automatic
+214.896667	0.000000	physiology	RRS14-RRS15	bruzzone	automatic
+214.896667	0.000000	physiology	RRS14-RRS15	mitro	automatic
+218.300000	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+218.300000	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+218.308333	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+218.308333	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+219.317500	0.000000	pathology_ied	RLIN9-RLIN10	bruzzone	automatic
+219.317500	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+220.605833	0.000000	pathology_ied	RLIN10-RLIN11	bruzzone	automatic
+220.605833	0.000000	physiology	RLIN10-RLIN11	mitro	automatic
+230.241667	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+230.241667	0.000000	physiology	LAH7-LAH8	mitro	automatic
+232.493333	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+232.493333	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+237.034167	0.000000	pathology_ied	RLIN2-RLIN3	bruzzone	automatic
+237.034167	0.000000	pathology_ied	RLIN2-RLIN3	mitro	automatic
+237.500833	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+237.500833	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+237.518333	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+237.518333	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+238.633333	0.000000	pathology_ied	RAH2-RAH3	bruzzone	automatic
+238.633333	0.000000	physiology	RAH2-RAH3	mitro	automatic
+238.635833	0.000000	pathology_ied	RAH1-RAH2	bruzzone	automatic
+238.635833	0.000000	physiology	RAH1-RAH2	mitro	automatic
+239.685833	0.000000	physiology	RPH11-RPH12	bruzzone	automatic
+239.685833	0.000000	pathology_ied	RPH11-RPH12	mitro	automatic
+239.690833	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+239.690833	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+240.065000	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+240.065000	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+240.087500	0.000000	pathology_ied	RPH7-RPH8	bruzzone	automatic
+240.087500	0.000000	pathology_ied	RPH7-RPH8	mitro	automatic
+240.090833	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+240.090833	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+240.177500	0.000000	pathology_ied	RAH8-RAH9	bruzzone	automatic
+240.177500	0.000000	physiology	RAH8-RAH9	mitro	automatic
+240.905833	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+240.905833	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+240.927500	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+240.927500	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+246.465000	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+246.465000	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+246.470000	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+246.470000	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+246.511667	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+246.511667	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+251.402500	0.000000	pathology_ied	RLIN10-RLIN11	bruzzone	automatic
+251.402500	0.000000	physiology	RLIN10-RLIN11	mitro	automatic
+252.286667	0.000000	physiology	ROF12-ROF13	bruzzone	automatic
+252.286667	0.000000	physiology	ROF12-ROF13	mitro	automatic
+253.090829	0.000000	pathology_ied	LPH3-LPH4	mitro	manual
+254.016755	0.000000	pathology_ied	LPH3-LPH4	mitro	manual
+256.432500	0.000000	pathology_ied	RLIN4-RLIN5	bruzzone	automatic
+256.432500	0.000000	pathology_ied	RLIN4-RLIN5	mitro	automatic
+257.425833	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+257.425833	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+257.465000	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+257.465000	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+257.468333	0.000000	physiology	RPH10-RPH11	bruzzone	automatic
+257.468333	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+262.892500	0.000000	class_0	RAH8-RAH9	bruzzone	automatic
+262.892500	0.000000	physiology	RAH8-RAH9	mitro	automatic
+266.810000	0.000000	pathology_ied	RLIN11-RLIN12	bruzzone	automatic
+266.810000	0.000000	physiology	RLIN11-RLIN12	mitro	automatic
+266.826667	0.000000	pathology_ied	RLIN10-RLIN11	bruzzone	automatic
+266.826667	0.000000	physiology	RLIN10-RLIN11	mitro	automatic
+266.833333	0.000000	pathology_ied	RLIN9-RLIN10	bruzzone	automatic
+266.833333	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+270.676667	0.000000	pathology_ied	RLIN9-RLIN10	bruzzone	automatic
+270.676667	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+270.684167	0.000000	pathology_ied	RLIN10-RLIN11	bruzzone	automatic
+270.684167	0.000000	physiology	RLIN10-RLIN11	mitro	automatic
+270.787500	0.000000	pathology_ied	RLIN11-RLIN12	bruzzone	automatic
+270.787500	0.000000	physiology	RLIN11-RLIN12	mitro	automatic
+270.875000	0.000000	pathology_ied	RAM11-RAM12	bruzzone	automatic
+270.875000	0.000000	pathology_ied	RAM11-RAM12	mitro	automatic
+271.048333	0.000000	pathology_ied	RAM10-RAM11	bruzzone	automatic
+271.048333	0.000000	pathology_ied	RAM10-RAM11	mitro	automatic
+271.803351	0.000000	pathology_ied	LPH2-LPH3	mitro	manual
+273.540564	0.000000	pathology_ied	LPH2-LPH3	mitro	manual
+275.837500	0.000000	physiology	RRS14-RRS15	bruzzone	automatic
+275.837500	0.000000	physiology	RRS14-RRS15	mitro	automatic
+276.891667	0.000000	physiology	RLIN11-RLIN12	bruzzone	automatic
+276.891667	0.000000	physiology	RLIN11-RLIN12	mitro	automatic
+278.152557	0.000000	pathology_ied	RPH1-RPH2	mitro	manual
+278.170194	0.000000	pathology_ied	RPH2-RPH3	mitro	manual
+278.205467	0.000000	pathology_ied	RPH3-RPH4	mitro	manual
+281.578333	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+281.578333	0.000000	physiology	LAH7-LAH8	mitro	automatic
+283.648333	0.000000	pathology_ied	RRS13-RRS14	bruzzone	automatic
+283.648333	0.000000	physiology	RRS13-RRS14	mitro	automatic
+283.653333	0.000000	pathology_ied	RRS14-RRS15	bruzzone	automatic
+283.653333	0.000000	physiology	RRS14-RRS15	mitro	automatic
+284.009167	0.000000	pathology_ied	RRS15-RRS16	bruzzone	automatic
+284.009167	0.000000	physiology	RRS15-RRS16	mitro	automatic
+285.413333	0.000000	class_0	RLIN2-RLIN3	bruzzone	automatic
+285.413333	0.000000	pathology_ied	RLIN2-RLIN3	mitro	automatic
+291.240000	0.000000	pathology_ied	RLIN4-RLIN5	bruzzone	automatic
+291.240000	0.000000	pathology_ied	RLIN4-RLIN5	mitro	automatic
+292.767500	0.000000	pathology_ied	RLIN4-RLIN5	bruzzone	automatic
+292.767500	0.000000	pathology_ied	RLIN4-RLIN5	mitro	automatic
+292.940000	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+292.940000	0.000000	physiology	LAH7-LAH8	mitro	automatic
+296.688713	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+296.732804	0.000000	pathology_ied	RPH9-RPH10	mitro	manual
+299.774167	0.000000	pathology_ied	RLIN2-RLIN3	bruzzone	automatic
+299.774167	0.000000	pathology_ied	RLIN2-RLIN3	mitro	automatic
+301.341667	0.000000	physiology	RAM6-RAM7	bruzzone	automatic
+301.341667	0.000000	physiology	RAM6-RAM7	mitro	automatic
+305.463333	0.000000	physiology	LAH8-LAH9	bruzzone	automatic
+305.463333	0.000000	physiology	LAH8-LAH9	mitro	automatic
+305.476667	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+305.476667	0.000000	physiology	LAH7-LAH8	mitro	automatic
+305.545833	0.000000	physiology	LAH11-LAH12	bruzzone	automatic
+305.545833	0.000000	physiology	LAH11-LAH12	mitro	automatic
+306.920000	0.000000	artifact	RAM11-RAM12	bruzzone	automatic
+306.920000	0.000000	artifact	RAM11-RAM12	mitro	automatic
+307.241667	0.000000	physiology	RLIN8-RLIN9	bruzzone	automatic
+307.241667	0.000000	physiology	RLIN8-RLIN9	mitro	automatic
+307.246667	0.000000	physiology	RLIN9-RLIN10	bruzzone	automatic
+307.246667	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+307.965833	0.000000	class_0	RAM11-RAM12	bruzzone	automatic
+307.965833	0.000000	artifact	RAM11-RAM12	mitro	automatic
+310.263333	0.000000	pathology_ied	RLIN2-RLIN3	bruzzone	automatic
+310.263333	0.000000	pathology_ied	RLIN2-RLIN3	mitro	automatic
+310.778333	0.000000	artifact	RAM11-RAM12	bruzzone	automatic
+310.778333	0.000000	artifact	RAM11-RAM12	mitro	automatic
+312.465000	0.000000	artifact	RAM11-RAM12	bruzzone	automatic
+312.465000	0.000000	artifact	RAM11-RAM12	mitro	automatic
+312.663333	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+312.663333	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+312.665833	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+312.665833	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+312.745000	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+312.745000	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+313.164167	0.000000	class_0	RAM11-RAM12	bruzzone	automatic
+313.164167	0.000000	artifact	RAM11-RAM12	mitro	automatic
+314.385000	0.000000	artifact	RAM11-RAM12	bruzzone	automatic
+314.385000	0.000000	artifact	RAM11-RAM12	mitro	automatic
+315.292500	0.000000	pathology_ied	RAH2-RAH3	bruzzone	automatic
+315.292500	0.000000	pathology_ied	RAH2-RAH3	mitro	automatic
+315.319167	0.000000	pathology_ied	RAH3-RAH4	bruzzone	automatic
+315.319167	0.000000	pathology_ied	RAH3-RAH4	mitro	automatic
+315.355000	0.000000	pathology_ied	RAM4-RAM5	bruzzone	automatic
+315.355000	0.000000	pathology_ied	RAM4-RAM5	mitro	automatic
+315.365833	0.000000	pathology_ied	RAH1-RAH2	bruzzone	automatic
+315.365833	0.000000	pathology_ied	RAH1-RAH2	mitro	automatic
+316.420833	0.000000	artifact	RAM11-RAM12	bruzzone	automatic
+316.420833	0.000000	artifact	RAM11-RAM12	mitro	automatic
+319.949167	0.000000	class_0	RAM9-RAM10	bruzzone	automatic
+319.949167	0.000000	pathology_ied	RAM9-RAM10	mitro	automatic
+321.045000	0.000000	artifact	RAM11-RAM12	bruzzone	automatic
+321.045000	0.000000	artifact	RAM11-RAM12	mitro	automatic
+321.746667	0.000000	pathology_ied	RLIN1-RLIN2	bruzzone	automatic
+321.746667	0.000000	pathology_ied	RLIN1-RLIN2	mitro	automatic
+321.988536	0.000000	pathology_ied	LAH3-LAH4	mitro	manual
+323.205000	0.000000	physiology	LPH9-LPH10	bruzzone	automatic
+323.205000	0.000000	physiology	LPH9-LPH10	mitro	automatic
+323.285833	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+323.285833	0.000000	physiology	LAH7-LAH8	mitro	automatic
+323.434167	0.000000	physiology	LAH11-LAH12	bruzzone	automatic
+323.434167	0.000000	physiology	LAH11-LAH12	mitro	automatic
+325.207231	0.000000	pathology_ied	LAH3-LAH4	mitro	manual
+326.110833	0.000000	artifact	RAM11-RAM12	bruzzone	automatic
+326.110833	0.000000	artifact	RAM11-RAM12	mitro	automatic
+327.586667	0.000000	artifact	RAM11-RAM12	bruzzone	automatic
+327.586667	0.000000	artifact	RAM11-RAM12	mitro	automatic
+328.437500	0.000000	pathology_ied	LPH11-LPH12	bruzzone	automatic
+328.437500	0.000000	physiology	LPH11-LPH12	mitro	automatic
+332.138448	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+332.182540	0.000000	pathology_ied	RPH7-RPH8	mitro	manual
+332.337500	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+332.337500	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+332.641093	0.000000	pathology_ied	RPH8-RPH9	mitro	manual
+332.649912	0.000000	pathology_ied	RPH7-RPH8	mitro	manual
+335.055833	0.000000	physiology	LAH8-LAH9	bruzzone	automatic
+335.055833	0.000000	physiology	LAH8-LAH9	mitro	automatic
+335.715000	0.000000	physiology	RLIN8-RLIN9	bruzzone	automatic
+335.715000	0.000000	physiology	RLIN8-RLIN9	mitro	automatic
+335.720833	0.000000	physiology	RLIN9-RLIN10	bruzzone	automatic
+335.720833	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+336.387500	0.000000	physiology	LAH2-LAH3	bruzzone	automatic
+336.387500	0.000000	pathology_ied	LAH2-LAH3	mitro	automatic
+340.119167	0.000000	pathology_ied	RRS15-RRS16	bruzzone	automatic
+340.119167	0.000000	physiology	RRS15-RRS16	mitro	automatic
+340.142500	0.000000	pathology_ied	RRS10-RRS11	bruzzone	automatic
+340.142500	0.000000	physiology	RRS10-RRS11	mitro	automatic
+340.143333	0.000000	pathology_ied	RRS14-RRS15	bruzzone	automatic
+340.143333	0.000000	physiology	RRS14-RRS15	mitro	automatic
+340.145000	0.000000	pathology_ied	RRS13-RRS14	bruzzone	automatic
+340.145000	0.000000	physiology	RRS13-RRS14	mitro	automatic
+340.149167	0.000000	pathology_ied	RRS11-RRS12	bruzzone	automatic
+340.149167	0.000000	physiology	RRS11-RRS12	mitro	automatic
+340.150000	0.000000	pathology_ied	RRS12-RRS13	bruzzone	automatic
+340.150000	0.000000	physiology	RRS12-RRS13	mitro	automatic
+340.158333	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+340.158333	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+344.580833	0.000000	physiology	LAH8-LAH9	bruzzone	automatic
+344.580833	0.000000	physiology	LAH8-LAH9	mitro	automatic
+344.600833	0.000000	physiology	LAH9-LAH10	bruzzone	automatic
+344.600833	0.000000	physiology	LAH9-LAH10	mitro	automatic
+344.606667	0.000000	physiology	LAH10-LAH11	bruzzone	automatic
+344.606667	0.000000	physiology	LAH10-LAH11	mitro	automatic
+346.826667	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+346.826667	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+346.828333	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+346.828333	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+349.722222	0.000000	pathology_ied	RAH2-RAH3	mitro	manual
+349.748677	0.000000	pathology_ied	RAH1-RAH2	mitro	manual
+349.792769	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+349.802500	0.000000	pathology_ied	RAM1-RAM2	bruzzone	automatic
+349.802500	0.000000	pathology_ied	RAM1-RAM2	mitro	automatic
+349.835833	0.000000	physiology	RAH3-RAH4	bruzzone	automatic
+349.835833	0.000000	pathology_ied	RAH3-RAH4	mitro	automatic
+350.696667	0.000000	physiology	RAH8-RAH9	bruzzone	automatic
+350.696667	0.000000	physiology	RAH8-RAH9	mitro	automatic
+352.117500	0.000000	pathology_ied	RAM10-RAM11	bruzzone	automatic
+352.117500	0.000000	pathology_ied	RAM10-RAM11	mitro	automatic
+360.883333	0.000000	physiology	RLIN9-RLIN10	bruzzone	automatic
+360.883333	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+360.900000	0.000000	physiology	RLIN10-RLIN11	bruzzone	automatic
+360.900000	0.000000	physiology	RLIN10-RLIN11	mitro	automatic
+362.791005	0.000000	pathology_ied	LAH3-LAH4	mitro	manual
+363.397500	0.000000	physiology	LAH8-LAH9	bruzzone	automatic
+363.397500	0.000000	physiology	LAH8-LAH9	mitro	automatic
+363.469167	0.000000	physiology	LPH9-LPH10	bruzzone	automatic
+363.469167	0.000000	physiology	LPH9-LPH10	mitro	automatic
+363.476667	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+363.476667	0.000000	physiology	LAH7-LAH8	mitro	automatic
+363.508333	0.000000	physiology	LAH10-LAH11	bruzzone	automatic
+363.508333	0.000000	physiology	LAH10-LAH11	mitro	automatic
+363.525833	0.000000	pathology_ied	RRS14-RRS15	bruzzone	automatic
+363.525833	0.000000	physiology	RRS14-RRS15	mitro	automatic
+363.531667	0.000000	pathology_ied	RRS13-RRS14	bruzzone	automatic
+363.531667	0.000000	physiology	RRS13-RRS14	mitro	automatic
+363.587500	0.000000	physiology	RRS11-RRS12	bruzzone	automatic
+363.587500	0.000000	physiology	RRS11-RRS12	mitro	automatic
+363.709167	0.000000	physiology	LAH11-LAH12	bruzzone	automatic
+363.709167	0.000000	physiology	LAH11-LAH12	mitro	automatic
+363.716667	0.000000	physiology	RRS10-RRS11	bruzzone	automatic
+363.716667	0.000000	physiology	RRS10-RRS11	mitro	automatic
+368.907500	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+368.907500	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+368.910000	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+368.910000	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+368.976667	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+368.976667	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+369.193122	0.000000	pathology_ied	LAH3-LAH4	mitro	manual
+373.126102	0.000000	pathology_ied	LPH1-LPH2	mitro	manual
+374.975833	0.000000	physiology	LPH6-LPH7	bruzzone	automatic
+374.975833	0.000000	physiology	LPH6-LPH7	mitro	automatic
+374.976667	0.000000	physiology	LPH7-LPH8	bruzzone	automatic
+374.976667	0.000000	physiology	LPH7-LPH8	mitro	automatic
+374.977500	0.000000	pathology_ied	LPH11-LPH12	bruzzone	automatic
+374.977500	0.000000	physiology	LPH11-LPH12	mitro	automatic
+374.979167	0.000000	physiology	LPH8-LPH9	bruzzone	automatic
+374.979167	0.000000	physiology	LPH8-LPH9	mitro	automatic
+375.071667	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+375.071667	0.000000	physiology	LAH7-LAH8	mitro	automatic
+375.138333	0.000000	physiology	LPH10-LPH11	bruzzone	automatic
+375.138333	0.000000	physiology	LPH10-LPH11	mitro	automatic
+376.255000	0.000000	pathology_ied	RAH1-RAH2	bruzzone	automatic
+376.255000	0.000000	pathology_ied	RAH1-RAH2	mitro	automatic
+376.268333	0.000000	pathology_ied	RAH2-RAH3	bruzzone	automatic
+376.268333	0.000000	pathology_ied	RAH2-RAH3	mitro	automatic
+376.360833	0.000000	pathology_ied	RAM2-RAM3	bruzzone	automatic
+376.360833	0.000000	pathology_ied	RAM2-RAM3	mitro	automatic
+376.370000	0.000000	pathology_ied	RAM1-RAM2	bruzzone	automatic
+376.370000	0.000000	pathology_ied	RAM1-RAM2	mitro	automatic
+376.370833	0.000000	pathology_ied	RAM3-RAM4	bruzzone	automatic
+376.370833	0.000000	pathology_ied	RAM3-RAM4	mitro	automatic
+376.371252	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+378.470018	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+379.475309	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+380.155833	0.000000	pathology_ied	RLIN2-RLIN3	bruzzone	automatic
+380.155833	0.000000	pathology_ied	RLIN2-RLIN3	mitro	automatic
+380.634167	0.000000	physiology	RRS13-RRS14	bruzzone	automatic
+380.634167	0.000000	physiology	RRS13-RRS14	mitro	automatic
+380.642500	0.000000	physiology	RRS14-RRS15	bruzzone	automatic
+380.642500	0.000000	physiology	RRS14-RRS15	mitro	automatic
+384.025573	0.000000	pathology_ied	LPH2-LPH3	mitro	manual
+384.131393	0.000000	pathology_ied	LPH3-LPH4	mitro	manual
+384.237213	0.000000	pathology_ied	LPH1-LPH2	mitro	manual
+386.550833	0.000000	physiology	RAH8-RAH9	bruzzone	automatic
+386.550833	0.000000	physiology	RAH8-RAH9	mitro	automatic
+386.609347	0.000000	pathology_ied	RAH2-RAH3	mitro	manual
+386.609347	0.000000	pathology_ied	RAH3-RAH4	mitro	manual
+386.679894	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+387.976190	0.000000	pathology_ied	LPH2-LPH3	mitro	manual
+388.082011	0.000000	pathology_ied	LPH1-LPH2	mitro	manual
+388.082011	0.000000	pathology_ied	LPH3-LPH4	mitro	manual
+395.568783	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+395.595238	0.000000	pathology_ied	RAH3-RAH4	mitro	manual
+395.670000	0.000000	pathology_ied	RAM1-RAM2	bruzzone	automatic
+395.670000	0.000000	pathology_ied	RAM1-RAM2	mitro	automatic
+395.683422	0.000000	pathology_ied	RAH2-RAH3	mitro	manual
+400.602500	0.000000	physiology	LAH8-LAH9	bruzzone	automatic
+400.602500	0.000000	physiology	LAH8-LAH9	mitro	automatic
+400.614167	0.000000	physiology	LAH7-LAH8	bruzzone	automatic
+400.614167	0.000000	physiology	LAH7-LAH8	mitro	automatic
+400.644167	0.000000	physiology	LAH11-LAH12	bruzzone	automatic
+400.644167	0.000000	physiology	LAH11-LAH12	mitro	automatic
+402.367500	0.000000	pathology_ied	ROF7-ROF8	bruzzone	automatic
+402.367500	0.000000	physiology	ROF7-ROF8	mitro	automatic
+402.376543	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+402.412500	0.000000	pathology_ied	RAH1-RAH2	bruzzone	automatic
+402.412500	0.000000	pathology_ied	RAH1-RAH2	mitro	automatic
+402.473333	0.000000	pathology_ied	RAH2-RAH3	bruzzone	automatic
+402.473333	0.000000	pathology_ied	RAH2-RAH3	mitro	automatic
+406.835833	0.000000	physiology	LAH11-LAH12	bruzzone	automatic
+406.835833	0.000000	physiology	LAH11-LAH12	mitro	automatic
+407.255833	0.000000	pathology_ied	RRS15-RRS16	bruzzone	automatic
+407.255833	0.000000	physiology	RRS15-RRS16	mitro	automatic
+407.257500	0.000000	pathology_ied	RRS14-RRS15	bruzzone	automatic
+407.257500	0.000000	physiology	RRS14-RRS15	mitro	automatic
+409.872134	0.000000	pathology_ied	RAH1-RAH2	mitro	manual
+409.880952	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+409.895833	0.000000	pathology_ied	RAM1-RAM2	bruzzone	automatic
+409.895833	0.000000	pathology_ied	RAM1-RAM2	mitro	automatic
+409.931667	0.000000	pathology_ied	RAH2-RAH3	bruzzone	automatic
+409.931667	0.000000	pathology_ied	RAH2-RAH3	mitro	automatic
+409.933862	0.000000	pathology_ied	RAH3-RAH4	mitro	manual
+413.413333	0.000000	physiology	RRS12-RRS13	bruzzone	automatic
+413.413333	0.000000	physiology	RRS12-RRS13	mitro	automatic
+414.704167	0.000000	pathology_ied	RLIN1-RLIN2	bruzzone	automatic
+414.704167	0.000000	pathology_ied	RLIN1-RLIN2	mitro	automatic
+416.140833	0.000000	pathology_ied	RLIN3-RLIN4	bruzzone	automatic
+416.140833	0.000000	pathology_ied	RLIN3-RLIN4	mitro	automatic
+417.907500	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+417.907500	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+417.920833	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+417.920833	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+418.289167	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+418.289167	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+418.824167	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+418.824167	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+418.825000	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+418.825000	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+418.828333	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+418.828333	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+419.304167	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+419.304167	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+419.766667	0.000000	pathology_ied	RPH7-RPH8	bruzzone	automatic
+419.766667	0.000000	pathology_ied	RPH7-RPH8	mitro	automatic
+419.767500	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+419.767500	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+419.768333	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+419.768333	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+419.816667	0.000000	physiology	RAM11-RAM12	bruzzone	automatic
+419.816667	0.000000	physiology	RAM11-RAM12	mitro	automatic
+420.493333	0.000000	physiology	LAH10-LAH11	bruzzone	automatic
+420.493333	0.000000	physiology	LAH10-LAH11	mitro	automatic
+420.580000	0.000000	physiology	RLIN9-RLIN10	bruzzone	automatic
+420.580000	0.000000	physiology	RLIN9-RLIN10	mitro	automatic
+420.610833	0.000000	physiology	RLIN11-RLIN12	bruzzone	automatic
+420.610833	0.000000	physiology	RLIN11-RLIN12	mitro	automatic
+425.604167	0.000000	pathology_ied	RPH7-RPH8	bruzzone	automatic
+425.604167	0.000000	pathology_ied	RPH7-RPH8	mitro	automatic
+425.798333	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+425.798333	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+425.802500	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+425.802500	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+425.822500	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+425.822500	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+427.355833	0.000000	pathology_ied	RPH7-RPH8	bruzzone	automatic
+427.355833	0.000000	pathology_ied	RPH7-RPH8	mitro	automatic
+427.486667	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+427.486667	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+427.487500	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+427.487500	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+427.515000	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+427.515000	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+427.998333	0.000000	class_0	RAH8-RAH9	bruzzone	automatic
+427.998333	0.000000	physiology	RAH8-RAH9	mitro	automatic
+428.481667	0.000000	pathology_ied	RAH2-RAH3	bruzzone	automatic
+428.481667	0.000000	pathology_ied	RAH2-RAH3	mitro	automatic
+428.496473	0.000000	pathology_ied	RAH1-RAH2	mitro	manual
+428.525833	0.000000	pathology_ied	RAM1-RAM2	bruzzone	automatic
+428.525833	0.000000	pathology_ied	RAM1-RAM2	mitro	automatic
+428.541667	0.000000	physiology	RAH3-RAH4	bruzzone	automatic
+428.541667	0.000000	pathology_ied	RAH3-RAH4	mitro	automatic
+428.563333	0.000000	pathology_ied	RAM3-RAM4	bruzzone	automatic
+428.563333	0.000000	pathology_ied	RAM6-RAM7	bruzzone	automatic
+428.563333	0.000000	pathology_ied	RAM3-RAM4	mitro	automatic
+428.563333	0.000000	pathology_ied	RAM6-RAM7	mitro	automatic
+428.565000	0.000000	pathology_ied	RAM4-RAM5	bruzzone	automatic
+428.565000	0.000000	pathology_ied	RAM4-RAM5	mitro	automatic
+428.566667	0.000000	pathology_ied	RAM5-RAM6	bruzzone	automatic
+428.566667	0.000000	pathology_ied	RAM5-RAM6	mitro	automatic
+428.619167	0.000000	pathology_ied	RAH4-RAH5	bruzzone	automatic
+428.619167	0.000000	pathology_ied	RAH4-RAH5	mitro	automatic
+437.235450	0.000000	pathology_ied	LAH3-LAH4	mitro	manual
+438.296667	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+438.296667	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+438.298333	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+438.298333	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+438.345000	0.000000	pathology_ied	RPH7-RPH8	bruzzone	automatic
+438.345000	0.000000	pathology_ied	RPH7-RPH8	mitro	automatic
+441.186067	0.000000	pathology_ied	LAH3-LAH4	mitro	manual
+446.115520	0.000000	pathology_ied	RAH2-RAH3	mitro	manual
+446.221340	0.000000	pathology_ied	RAH1-RAH2	mitro	manual
+446.274250	0.000000	pathology_ied	RAH4-RAH5	mitro	manual
+446.368333	0.000000	physiology	RAH3-RAH4	bruzzone	automatic
+446.368333	0.000000	pathology_ied	RAH3-RAH4	mitro	automatic
+447.880000	0.000000	physiology	RPH9-RPH10	bruzzone	automatic
+447.880000	0.000000	physiology	RPH9-RPH10	mitro	automatic
+448.734167	0.000000	physiology	LPH7-LPH8	bruzzone	automatic
+448.734167	0.000000	physiology	LPH7-LPH8	mitro	automatic
+451.990833	0.000000	pathology_ied	RLIN9-RLIN10	bruzzone	automatic
+451.990833	0.000000	pathology_ied	RLIN9-RLIN10	mitro	automatic
+451.994167	0.000000	pathology_ied	RLIN10-RLIN11	bruzzone	automatic
+451.994167	0.000000	pathology_ied	RLIN10-RLIN11	mitro	automatic
+454.990000	0.000000	physiology	LAH11-LAH12	bruzzone	automatic
+454.990000	0.000000	physiology	LAH11-LAH12	mitro	automatic
+460.402500	0.000000	physiology	LPH8-LPH9	bruzzone	automatic
+460.402500	0.000000	physiology	LPH8-LPH9	mitro	automatic
+460.403333	0.000000	pathology_ied	LPH11-LPH12	bruzzone	automatic
+460.403333	0.000000	physiology	LPH11-LPH12	mitro	automatic
+460.510833	0.000000	physiology	LPH9-LPH10	bruzzone	automatic
+460.510833	0.000000	physiology	LPH9-LPH10	mitro	automatic
+460.610833	0.000000	class_0	LAH7-LAH8	bruzzone	automatic
+460.610833	0.000000	physiology	LAH7-LAH8	mitro	automatic
+462.797500	0.000000	class_0	RAM11-RAM12	bruzzone	automatic
+462.797500	0.000000	physiology	RAM11-RAM12	mitro	automatic
+463.194167	0.000000	pathology_ied	RLIN1-RLIN2	bruzzone	automatic
+463.194167	0.000000	physiology	RLIN1-RLIN2	mitro	automatic
+465.003333	0.000000	physiology	LPH9-LPH10	bruzzone	automatic
+465.003333	0.000000	physiology	LPH9-LPH10	mitro	automatic
+465.489418	0.000000	pathology_ied	RRS3-RRS4	mitro	manual
+465.551146	0.000000	pathology_ied	RRS1-RRS2	mitro	manual
+465.559965	0.000000	pathology_ied	RRS2-RRS3	mitro	manual
+465.650000	0.000000	physiology	RRS11-RRS12	bruzzone	automatic
+465.650000	0.000000	physiology	RRS11-RRS12	mitro	automatic
+465.655833	0.000000	physiology	RRS12-RRS13	bruzzone	automatic
+465.655833	0.000000	physiology	RRS12-RRS13	mitro	automatic
+466.010000	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+466.010000	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+466.080247	0.000000	pathology_ied	RRS3-RRS4	mitro	manual
+466.133157	0.000000	pathology_ied	RRS1-RRS2	mitro	manual
+466.291887	0.000000	pathology_ied	RRS2-RRS3	mitro	manual
+466.671667	0.000000	pathology_ied	RLIN4-RLIN5	bruzzone	automatic
+466.671667	0.000000	pathology_ied	RLIN4-RLIN5	mitro	automatic
+467.270000	0.000000	class_0	LPH1-LPH2	bruzzone	automatic
+467.270000	0.000000	pathology_ied	LPH1-LPH2	mitro	automatic
+469.790000	0.000000	physiology	RPH11-RPH12	bruzzone	automatic
+469.790000	0.000000	physiology	RPH11-RPH12	mitro	automatic
+469.845000	0.000000	class_0	RAH7-RAH8	bruzzone	automatic
+469.845000	0.000000	physiology	RAH7-RAH8	mitro	automatic
+470.440833	0.000000	artifact	RLIN2-RLIN3	bruzzone	automatic
+470.440833	0.000000	pathology_ied	RLIN2-RLIN3	mitro	automatic
+472.322500	0.000000	pathology_ied	RPH7-RPH8	bruzzone	automatic
+472.322500	0.000000	pathology_ied	RPH7-RPH8	mitro	automatic
+472.373333	0.000000	pathology_ied	RPH9-RPH10	bruzzone	automatic
+472.373333	0.000000	pathology_ied	RPH9-RPH10	mitro	automatic
+472.375833	0.000000	pathology_ied	RPH8-RPH9	bruzzone	automatic
+472.375833	0.000000	pathology_ied	RPH8-RPH9	mitro	automatic
+472.942500	0.000000	pathology_ied	RPH10-RPH11	bruzzone	automatic
+472.942500	0.000000	pathology_ied	RPH10-RPH11	mitro	automatic
+475.348325	0.000000	pathology_ied	LAH3-LAH4	mitro	manual
+477.508333	0.000000	class_0	RAH2-RAH3	bruzzone	automatic
+477.508333	0.000000	pathology_ied	RAH2-RAH3	mitro	automatic
+477.509167	0.000000	class_0	RAH4-RAH5	bruzzone	automatic
+477.509167	0.000000	pathology_ied	RAH4-RAH5	mitro	automatic
+477.544092	0.000000	pathology_ied	RAM5-RAM6	mitro	manual
+477.552910	0.000000	pathology_ied	RAM1-RAM2	mitro	manual
+477.570547	0.000000	pathology_ied	RAM2-RAM3	mitro	manual
+477.593333	0.000000	class_0	RAM4-RAM5	bruzzone	automatic
+477.593333	0.000000	pathology_ied	RAM4-RAM5	mitro	automatic
+477.618333	0.000000	class_0	RAH3-RAH4	bruzzone	automatic
+477.618333	0.000000	pathology_ied	RAH3-RAH4	mitro	automatic
+477.658730	0.000000	pathology_ied	RAM3-RAM4	mitro	manual
+479.475309	0.000000	pathology_ied	LAH3-LAH4	mitro	manual

@@ -24,7 +24,7 @@ The three participant recordings were written to BrainVision (`IEEE_FLOAT_32`) w
 - A fourth recording in the first conversion (`sub-04`) was the acquisition software's `TestSubject.dat` example file, not a participant, and was excluded from the release.
 - Dataset 1 of the paper (3-second labelled segments from Brno and Mayo Clinic) is not part of this dataset.
 - Electrode coordinates (`x`, `y`, `z`, `size`) are not provided by the source (`n/a`; `iEEGCoordinateSystem: "Other"`, `iEEGCoordinateUnits: "n/a"`).
-- No participant demographics (`participants.json` absent; `participants.tsv` lists `participant_id` only), no session subdirectories (`0` sessions), and no `scans.tsv` file and no processing-script, sourcedata, or derivative directories are present.
+- No participant demographics (`participants.json` absent; `participants.tsv` lists `participant_id` only), no session subdirectories (`0` sessions), and no `scans.tsv` file, and no sourcedata or derivative directories are present (`code/receipts/` holds verification receipts only).
 - `task-ieeg` is a placeholder BIDS task label used during conversion because the source files do not encode a task label; the visual search task identity comes from the associated paper for DS2.
 
 ## Ethics
@@ -47,10 +47,10 @@ Cite the figshare record ("Data for artifactClassification", doi:10.6084/m9.figs
 - **Subjects / sessions / recordings:** 3 participants (`sub-01`, `sub-02`, `sub-03`), 0 sessions, 3 continuous BrainVision `ieeg` recordings (`task-ieeg`).
 - **Sampling rate and duration:** 1200.0 Hz across all 3 recordings; 480.0 s per recording, total recording duration 1440.0 s (0.4000 hours).
 - **Per-recording channels and events:**
-  - `sub-01`: 95 SEEG channels (89 `good`, 6 `bad`); 361 event rows (`trial_type`: `artifact`, `class_0`, `pathology_ied`, `physiology`; `annotator`: `auto_detector`).
-  - `sub-02`: 88 SEEG channels (81 `good`, 7 `bad`); 657 event rows (`trial_type`: `pathology_ied`, `physiology`; `annotator`: `auto_detector`, `bruzzone`).
-  - `sub-03`: 89 SEEG channels (66 `good`, 23 `bad`); 1384 event rows (`trial_type`: `artifact`, `pathology_ied`, `physiology`; `annotator`: `auto_detector`, `bruzzone`).
-  - **Total events:** 2402 rows across 3 `*_events.tsv` files (`onset`, `duration`, `trial_type`, `channel`, `annotator`).
+  - `sub-01`: 95 SEEG channels (89 `good`, 6 `bad`); 831 event rows (`trial_type`: `artifact`, `class_0`, `pathology_ied`, `physiology`; `annotator`: `bruzzone`, `mitro`).
+  - `sub-02`: 88 SEEG channels (81 `good`, 7 `bad`); 1304 event rows (`trial_type`: `artifact`, `pathology_ied`, `physiology`; `annotator`: `bruzzone`, `mitro`).
+  - `sub-03`: 89 SEEG channels (66 `good`, 23 `bad`); 2747 event rows (`trial_type`: `artifact`, `pathology_ied`, `physiology`; `annotator`: `bruzzone`, `mitro`).
+  - **Total events:** 4882 rows across 3 `*_events.tsv` files (`onset`, `duration`, `trial_type`, `channel`, `annotator`, `detection`; described in `task-ieeg_events.json`): each detector event once per epileptologist with their class, plus their manual marks.
 
 ## File layout
 
@@ -59,4 +59,6 @@ Cite the figshare record ("Data for artifactClassification", doi:10.6084/m9.figs
 - `CHANGES`: release version history.
 - `LICENSE`: CC-BY-4.0 license text.
 - `participants.tsv`: participant list (3 participants: `sub-01`, `sub-02`, `sub-03`).
+- `task-ieeg_events.json`: description of the `*_events.tsv` columns.
+- `code/receipts/`: verification receipts (script and output) for changes to the release.
 - `sub-01/ieeg/` .. `sub-03/ieeg/`: 3 continuous bipolar SEEG BrainVision recordings with `sub-XX_task-ieeg_ieeg.{vhdr,vmrk,eeg}`, `sub-XX_task-ieeg_ieeg.json`, `sub-XX_task-ieeg_channels.tsv`, `sub-XX_task-ieeg_events.tsv`, `sub-XX_electrodes.tsv`, and `sub-XX_coordsystem.json`.

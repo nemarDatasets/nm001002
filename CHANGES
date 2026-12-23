@@ -1,3 +1,8 @@
+1.0.11	2026-12-23
+  - events.tsv regenerated from the figshare CC01-CC03.mat markings: onsets are the source times in seconds (were (floor(t) - 1) / 1200 s, all below 0.4 s; 3 events with t < 1 s were dropped); detector events carry the class of each epileptologist (`annotator` bruzzone or mitro, was `auto_detector` with bruzzone's class only); mitro's 109 manual marks (sub-01) added; new column `detection` (automatic or manual). Receipt in code/receipts.
+  - task-ieeg_events.json added (column descriptions); README event counts updated.
+  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+
 1.0.10	2026-12-22
   - Removed literal directory-name reference from README.md Known limitations note and bumped Version to 1.0.10.
 
