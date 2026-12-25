@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial EEG Data for Artifact Classification",
-  "description": "This dataset provides 8 minutes of continuous stereotactic EEG (SEEG) from each of three patients, recorded at the University of Florida Neuromedicine Hospital during a visual search task. Recordings were sampled at 1200 Hz from depth electrodes and re-referenced to a bipolar montage. Event annotations label artifact, pathology (interictal epileptiform discharge) and physiological activity. It is a BIDS conversion of dataset 2 from Long et al. (NeuroImage 2023) on intracranial artifact classification.",
-  "methods_description": "Stereotactic EEG was recorded from depth electrodes at 1200 Hz using a g.HIamp amplifier (Guger Technologies) in three patients performing a visual search task. The source authors re-referenced the data to a bipolar montage. The files were converted to BrainVision format (IEEE float32) with BIDS sidecars, without additional filtering or resampling.",
+  "description": "Eight-minute continuous stereotactic EEG (SEEG) recordings from three patients at the University of Florida Neuromedicine Hospital, acquired during a visual search task at 1200 Hz and re-referenced to a bipolar montage. This is a BIDS conversion of dataset 2 from Long et al. (NeuroImage 2023) on intracranial artifact classification. Event annotations label segments as artifact, pathology (interictal epileptiform discharges), or physiological activity.",
+  "methods_description": "SEEG was recorded from depth electrodes with a g.HIamp amplifier (Guger Technologies) at 1200 Hz during a visual search task. The source authors re-referenced the data to a bipolar montage. The files were converted to BrainVision format (IEEE float32) with BIDS sidecars, with no additional filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -66,7 +66,7 @@
     "ieeg"
   ],
   "sizes": [
-    "1.16 GB (9 files)"
+    "598 MB (7 files)"
   ],
   "formats": [
     ".eeg",
@@ -77,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8cbf18f78148c81f7fbdfe8a44456921fb997eff0e7facd4e2b67ee01f5b1641"
+  "source_hash": "69341e304b4e8978b17a924b46ac6b442ea41a65972c6f4f7f4088732c5db7de"
 }
