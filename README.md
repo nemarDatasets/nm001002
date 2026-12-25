@@ -24,7 +24,7 @@ The three participant recordings were written to BrainVision (`IEEE_FLOAT_32`) w
 - A fourth recording in the first conversion (`sub-04`) was the acquisition software's `TestSubject.dat` example file, not a participant, and was excluded from the release.
 - Dataset 1 of the paper (3-second labelled segments from Brno and Mayo Clinic) is not part of this dataset.
 - Electrode coordinates (`x`, `y`, `z`, `size`) are not provided by the source (`n/a`; `iEEGCoordinateSystem: "Other"`, `iEEGCoordinateUnits: "n/a"`).
-- No participant demographics (`participants.json` absent; `participants.tsv` lists `participant_id` only), no session subdirectories (`0` sessions), and no `scans.tsv` file and no processing-script, sourcedata, or derivative directories are present.
+- No participant demographics (`participants.tsv` lists `participant_id` only), no session subdirectories (`0` sessions), and no `scans.tsv` file and no processing-script, sourcedata, or derivative directories are present.
 - `task-ieeg` is a placeholder BIDS task label used during conversion because the source files do not encode a task label; the visual search task identity comes from the associated paper for DS2.
 
 ## Ethics
@@ -58,5 +58,6 @@ Cite the figshare record ("Data for artifactClassification", doi:10.6084/m9.figs
 - `README.md`: dataset overview, conversion notes, known limitations, ethics, and file layout.
 - `CHANGES`: release version history.
 - `LICENSE`: CC-BY-4.0 license text.
+- `participants.json`: column definitions for `participants.tsv`.
 - `participants.tsv`: participant list (3 participants: `sub-01`, `sub-02`, `sub-03`).
 - `sub-01/ieeg/` .. `sub-03/ieeg/`: 3 continuous bipolar SEEG BrainVision recordings with `sub-XX_task-ieeg_ieeg.{vhdr,vmrk,eeg}`, `sub-XX_task-ieeg_ieeg.json`, `sub-XX_task-ieeg_channels.tsv`, `sub-XX_task-ieeg_events.tsv`, `sub-XX_electrodes.tsv`, and `sub-XX_coordsystem.json`.

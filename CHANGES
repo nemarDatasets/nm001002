@@ -1,3 +1,6 @@
+1.0.11	2026-12-25
+  - Added participants.json defining participant_id, and .gitattributes; updated README.md to match.
+
 1.0.10	2026-12-22
   - Removed literal directory-name reference from README.md Known limitations note and bumped Version to 1.0.10.
 
