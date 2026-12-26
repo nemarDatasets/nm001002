@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial EEG Data for Artifact Classification",
-  "description": "Stereotactic EEG (SEEG) recordings from three patients at the University of Florida Neuromedicine Hospital, collected during a visual search task. Each patient contributes 8 minutes of continuous data sampled at 1200 Hz, re-referenced to a bipolar montage. Event annotations from two epileptologists label artifacts, pathology and physiology, to support artifact classification in intracranial cognitive neuroscience research. This is a BIDS conversion of dataset 2 from Long et al. (NeuroImage 2023).",
-  "methods_description": "SEEG was recorded from depth electrodes at 1200 Hz with a g.HIamp amplifier (Guger Technologies) and re-referenced by the source authors to a bipolar montage. Events were proposed by an automatic detector and rated independently by two epileptologists, who also added manual events. Source files were converted to BrainVision format with BIDS sidecars, without additional filtering or resampling.",
+  "description": "Stereotactic EEG (SEEG) recordings from three patients at the University of Florida Neuromedicine Hospital, collected during a visual search task. Each patient contributed 8 minutes of continuous data sampled at 1200 Hz and re-referenced to a bipolar montage. Event annotations from two epileptologists label artifacts, pathology, and physiology, supporting development and evaluation of intracranial artifact classification methods. This is a BIDS conversion of dataset 2 from Long et al. (NeuroImage 2023).",
+  "methods_description": "Depth electrode SEEG was recorded at 1200 Hz with a g.HIamp amplifier (Guger Technologies) during a visual search task. The source authors re-referenced the data to a bipolar montage. Events were marked automatically by a detector and manually, then rated by two epileptologists. The files were converted to BrainVision format without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,15 +16,13 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "stereotactic EEG"
+      "term": "stereoelectroencephalography"
     },
     {
       "term": "artifact classification"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "epilepsy"
     },
     {
       "term": "visual search"
@@ -77,5 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "65dae8b3a7dbd4bcf12804970cfa14f0202f5958a94986043373d2f955567c46"
+  "source_hash": "93bbedb7e79929dd3f7063b7a02c0b4ef1f90a4bf1669c76f407e6ea9c853f7d"
 }
