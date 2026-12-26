@@ -47,10 +47,10 @@ Cite the figshare record ("Data for artifactClassification", doi:10.6084/m9.figs
 - **Subjects / sessions / recordings:** 3 participants (`sub-01`, `sub-02`, `sub-03`), 0 sessions, 3 continuous BrainVision `ieeg` recordings (`task-ieeg`).
 - **Sampling rate and duration:** 1200.0 Hz across all 3 recordings; 480.0 s per recording, total recording duration 1440.0 s (0.4000 hours).
 - **Per-recording channels and events:**
-  - `sub-01`: 95 SEEG channels (89 `good`, 6 `bad`); 361 event rows (`trial_type`: `artifact`, `class_0`, `pathology_ied`, `physiology`; `annotator`: `auto_detector`).
-  - `sub-02`: 88 SEEG channels (81 `good`, 7 `bad`); 657 event rows (`trial_type`: `pathology_ied`, `physiology`; `annotator`: `auto_detector`, `bruzzone`).
-  - `sub-03`: 89 SEEG channels (66 `good`, 23 `bad`); 1384 event rows (`trial_type`: `artifact`, `pathology_ied`, `physiology`; `annotator`: `auto_detector`, `bruzzone`).
-  - **Total events:** 2402 rows across 3 `*_events.tsv` files (`onset`, `duration`, `trial_type`, `channel`, `annotator`).
+  - `sub-01`: 95 SEEG channels (89 `good`, 6 `bad`); 831 event rows (`annotator`: `bruzzone`, `mitro`; `detection`: `automatic`, `manual`, including `mitro`'s 109 manual events).
+  - `sub-02`: 88 SEEG channels (81 `good`, 7 `bad`); 1304 event rows (`annotator`: `bruzzone`, `mitro`; `detection`: `automatic`, `manual`).
+  - `sub-03`: 89 SEEG channels (66 `good`, 23 `bad`); 2747 event rows (`annotator`: `bruzzone`, `mitro`; `detection`: `automatic`, `manual`).
+  - **Total events:** 4882 rows across 3 `*_events.tsv` files (`onset`, `duration`, `trial_type`, `channel`, `annotator`, `detection`).
 
 ## File layout
 
@@ -60,6 +60,7 @@ Cite the figshare record ("Data for artifactClassification", doi:10.6084/m9.figs
 - `LICENSE`: CC-BY-4.0 license text.
 - `participants.json`: column definitions for `participants.tsv`.
 - `participants.tsv`: participant list (3 participants: `sub-01`, `sub-02`, `sub-03`).
+- `task-ieeg_events.json`: sidecar describing `onset`, `duration`, `trial_type`, `channel`, `annotator` (`bruzzone`, `mitro`), and `detection` (`automatic`, `manual`).
 - `sub-01/ieeg/` .. `sub-03/ieeg/`: 3 continuous bipolar SEEG BrainVision recordings with `sub-XX_task-ieeg_ieeg.{vhdr,vmrk,eeg}`, `sub-XX_task-ieeg_ieeg.json`, `sub-XX_task-ieeg_channels.tsv`, `sub-XX_task-ieeg_events.tsv`, `sub-XX_electrodes.tsv`, and `sub-XX_coordsystem.json`.
 
 ## Event annotations and known omissions (v1.0.12)

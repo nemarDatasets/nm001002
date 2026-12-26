@@ -1,3 +1,6 @@
+1.0.13 2026-12-26
+  - Updated README.md At a glance section with exact v1.0.12 event row counts (sub-01: 831, sub-02: 1304, sub-03: 2747, total: 4882), annotator values (bruzzone, mitro), detection column (automatic, manual), and added task-ieeg_events.json to File layout.
+
 1.0.12 2026-12-26
   - Applied PR #1 (events-seconds-annotators): corrected all events.tsv onsets to seconds, recovered 3 previously dropped events (t < 1 s: 2 in sub-02, 1 in sub-03), added second epileptologist (mitro) including 109 manual events in sub-01, separated annotator and detection columns, and added task-ieeg_events.json.
   - Documented class_0 (undocumented/unclassified in source ReadMe.txt) and noted that source anat_mapping and bipolarSOZ fields are omitted from the BIDS tables in README.md.
