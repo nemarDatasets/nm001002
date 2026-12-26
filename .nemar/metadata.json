@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial EEG Data for Artifact Classification",
-  "description": "Eight-minute continuous stereotactic EEG (SEEG) recordings from three patients at the University of Florida Neuromedicine Hospital, acquired during a visual search task at 1200 Hz and re-referenced to a bipolar montage. This is a BIDS conversion of dataset 2 from Long et al. (NeuroImage 2023) on intracranial artifact classification. Event annotations label segments as artifact, pathology (interictal epileptiform discharges), or physiological activity.",
-  "methods_description": "SEEG was recorded from depth electrodes with a g.HIamp amplifier (Guger Technologies) at 1200 Hz during a visual search task. The source authors re-referenced the data to a bipolar montage. The files were converted to BrainVision format (IEEE float32) with BIDS sidecars, with no additional filtering or resampling.",
+  "description": "Eight minutes of continuous stereotactic EEG (SEEG) recorded at 1200 Hz from each of three patients at the University of Florida Neuromedicine Hospital during a visual search task. Signals are re-referenced to a bipolar montage and annotated by automatic detection and epileptologist review as artifact, pathology (interictal epileptiform discharges), or physiology. This is a BIDS conversion of Dataset 2 from Long et al. (NeuroImage 2023), intended for developing and testing intracranial artifact classification methods.",
+  "methods_description": "SEEG was recorded from depth electrodes with a g.HIamp amplifier (Guger Technologies) at 1200 Hz and re-referenced to a bipolar montage by the source authors. Events were proposed by an automatic detector and rated by two epileptologists, with some events added manually. Files were converted to BrainVision format (IEEE float32) without additional filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,12 +25,12 @@
       "term": "interictal epileptiform discharges"
     },
     {
-      "term": "visual search"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "visual search"
     }
   ],
   "related_identifiers": [
@@ -77,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "69341e304b4e8978b17a924b46ac6b442ea41a65972c6f4f7f4088732c5db7de"
+  "source_hash": "78b69ac375acf32318a2db6d21130930805e179e87ca3a749b13ade983a45284"
 }
