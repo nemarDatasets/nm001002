@@ -61,3 +61,11 @@ Cite the figshare record ("Data for artifactClassification", doi:10.6084/m9.figs
 - `participants.json`: column definitions for `participants.tsv`.
 - `participants.tsv`: participant list (3 participants: `sub-01`, `sub-02`, `sub-03`).
 - `sub-01/ieeg/` .. `sub-03/ieeg/`: 3 continuous bipolar SEEG BrainVision recordings with `sub-XX_task-ieeg_ieeg.{vhdr,vmrk,eeg}`, `sub-XX_task-ieeg_ieeg.json`, `sub-XX_task-ieeg_channels.tsv`, `sub-XX_task-ieeg_events.tsv`, `sub-XX_electrodes.tsv`, and `sub-XX_coordsystem.json`.
+
+## Event annotations and known omissions (v1.0.12)
+
+- **Two independent epileptologists:** `events.tsv` includes markings from both source annotators (`bruzzone` and `mitro`, stored in the `annotator` column), including `mitro`'s 109 manually added events in `sub-01`.
+- **Detection method:** the `detection` column separates `automatic` (detector-proposed events, rated independently by both epileptologists) from `manual` (events added by hand).
+- **Onsets and previously missing events:** all event onsets are in seconds (fixing an earlier bug that stored `(floor(t) - 1) / 1200` s and dropped 3 events with `t < 1 s`: 2 in `sub-02` and 1 in `sub-03`).
+- **`class_0`:** events assigned class `0` in the source `.mat` struct; the source `ReadMe.txt` only documents classes `1` (artifact), `2` (pathology), and `3` (physiology), so `class_0` is retained as unclassified.
+- **Channel anatomical labels and SOZ flags:** the source `.mat` files (`CC01.mat`–`CC03.mat`) also contain `anat_mapping` (anatomical labels) and `bipolarSOZ` (1 = SOZ, 0 = not SOZ) fields, which are left out of the BIDS channel/electrode tables in this release.

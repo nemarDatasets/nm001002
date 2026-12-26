@@ -1,0 +1,36 @@
+{
+  "onset": {
+    "Description": "Event time from the start of the recording: the source time (Events.autoIdx or Events.manualIdx, in seconds) of the annotator's struct in the figshare CC<nn>.mat.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Point events.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Event class assigned by the annotator (Events.autoClass or Events.manualClass).",
+    "Levels": {
+      "artifact": "class 1",
+      "pathology_ied": "class 2 (pathology)",
+      "physiology": "class 3",
+      "class_0": "class 0, not documented by the source"
+    }
+  },
+  "channel": {
+    "Description": "Bipolar channel the event belongs to."
+  },
+  "annotator": {
+    "Description": "Epileptologist whose markings the row comes from (source struct bruzzone or mitro).",
+    "Levels": {
+      "bruzzone": "bruzzone struct",
+      "mitro": "mitro struct"
+    }
+  },
+  "detection": {
+    "Description": "How the event was found.",
+    "Levels": {
+      "automatic": "found by the authors' automatic detector (Events.autoIdx); the same events appear for both annotators, each with their own class",
+      "manual": "added by the annotator (Events.manualIdx)"
+    }
+  }
+}
